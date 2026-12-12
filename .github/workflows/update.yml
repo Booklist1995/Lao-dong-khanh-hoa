@@ -1,0 +1,40 @@
+name: Cap nhat tin tuc Lao dong Khanh Hoa
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-and-notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tai ma nguon tu kho luu tru
+        uses: actions/checkout@v4
+
+      - name: Thiet lap Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Quet tin RSS, cham diem va gui canh bao Telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 khanh_hoa_labor_monitor.py --live --out khanh_hoa_alerts.json
+
+      - name: Luu file khanh_hoa_alerts.json moi len GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add khanh_hoa_alerts.json
+          if git diff --staged --quiet; then
+            echo "Khong co tin moi."
+          else
+            git commit -m "chore: cap nhat tin tuc lao dong Khanh Hoa"
+            git push
+          fi
