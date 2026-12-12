@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>Giám sát Lao động &amp; An sinh Khánh Hòa</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes slideUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .animate-slide-up { animation: slideUp 0.22s ease-out; }
+  </style>
+</head>
+<body class="bg-slate-100 text-slate-900 min-h-screen flex justify-center">
+  <!-- App Shell -->
+  <div class="w-full max-w-md bg-slate-50 min-h-screen flex flex-col shadow-xl border-x border-slate-200 relative pb-20">
+
+    <!-- Top Sticky Header -->
+    <header class="sticky top-0 z-30 bg-slate-900 text-white px-4 pt-3.5 pb-3 shadow-md">
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2.5 min-w-0">
+          <div class="w-9 h-9 rounded-xl bg-blue-600 flex items-center justify-center shrink-0 shadow-inner">
+            <i data-lucide="shield-alert" class="w-5 h-5 text-white"></i>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm font-bold tracking-tight truncate">Lao động Khánh Hòa</h1>
+            <p class="text-[11px] text-slate-300 truncate" id="header-subtitle">2 tầng nguồn · Trung ương &amp; Địa phương</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-1.5 shrink-0">
+          <label for="json-upload" class="cursor-pointer inline-flex items-center gap-1 bg-slate-800 hover:bg-slate-700 active:bg-slate-600 text-slate-100 text-xs font-medium px-2.5 py-1.5 rounded-lg border border-slate-700 transition">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+            <span>Nạp JSON</span>
+          </label>
+          <input id="json-upload" type="file" accept=".json,application/json" class="hidden" />
+          <button id="btn-bell" type="button" aria-label="Xem cảnh báo khẩn" class="relative p-2 rounded-lg bg-slate-800 hover:bg-slate-700 transition">
+            <i data-lucide="bell" class="w-4 h-4 text-slate-100"></i>
+            <span id="bell-badge" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-red-500 text-white text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Search Bar -->
+      <div id="search-container" class="mt-3 relative">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Tìm theo từ khóa, địa bàn, doanh nghiệp..."
+          class="w-full bg-slate-800/90 text-white placeholder-slate-400 text-xs rounded-xl pl-9 pr-8 py-2.5 border border-slate-700 focus:outline-none focus:border-blue-400"
+        />
+        <button id="btn-clear-search" type="button" aria-label="Xóa tìm kiếm" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 overflow-y-auto">
+      <!-- TAB 1: BẢNG TIN -->
+      <section id="view-feed" class="p-3.5 space-y-3">
+        <!-- KPI Summary Strip -->
+        <div class="grid grid-cols-3 gap-2">
+          <button type="button" data-quick-level="KHẨN CẤP" class="kpi-btn text-left bg-red-50 hover:bg-red-100 border border-red-200 rounded-xl p-2.5 transition">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-semibold text-red-700">Khẩn cấp</span>
+              <span class="w-2 h-2 rounded-full bg-red-500"></span>
+            </div>
+            <p id="kpi-urgent" class="text-lg font-bold text-red-800 mt-0.5">0</p>
+          </button>
+          <button type="button" data-quick-level="THEO DÕI" class="kpi-btn text-left bg-amber-50 hover:bg-amber-100 border border-amber-200 rounded-xl p-2.5 transition">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-semibold text-amber-700">Theo dõi</span>
+              <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+            </div>
+            <p id="kpi-watch" class="text-lg font-bold text-amber-800 mt-0.5">0</p>
+          </button>
+          <button type="button" data-quick-tier="central" class="kpi-btn text-left bg-blue-50 hover:bg-blue-100 border border-blue-200 rounded-xl p-2.5 transition">
+            <div class="flex items-center justify-between">
+              <span class="text-[11px] font-semibold text-blue-700">Chính sách TƯ</span>
+              <i data-lucide="landmark" class="w-3.5 h-3.5 text-blue-600"></i>
+            </div>
+            <p id="kpi-central" class="text-lg font-bold text-blue-800 mt-0.5">0</p>
+          </button>
+        </div>
+
+        <!-- 4 Topic Filter Pills -->
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5" id="topic-pills"></div>
+
+        <!-- Secondary Filters: Alert Level + Tier -->
+        <div class="flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" id="level-pills"></div>
+          <select id="tier-select" aria-label="Lọc tầng nguồn" class="shrink-0 bg-white border border-slate-200 rounded-lg text-[11px] font-medium text-slate-700 px-2 py-1.5 focus:outline-none focus:border-blue-500">
+            <option value="ALL">Mọi nguồn</option>
+            <option value="local_press">Khánh Hòa</option>
+            <option value="central">Trung ương</option>
+          </select>
+        </div>
+
+        <!-- Sort Mode & Time Window Bar -->
+        <div class="flex items-center justify-between gap-2 bg-white border border-slate-200 rounded-xl p-1.5">
+          <div class="flex items-center gap-1" id="sort-pills">
+            <button type="button" data-sort="hybrid" class="sort-pill text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-900 text-white transition">Nóng + Mới</button>
+            <button type="button" data-sort="newest" class="sort-pill text-[11px] font-medium px-2.5 py-1 rounded-lg text-slate-600 hover:bg-slate-100 transition">Mới nhất</button>
+            <button type="button" data-sort="score" class="sort-pill text-[11px] font-medium px-2.5 py-1 rounded-lg text-slate-600 hover:bg-slate-100 transition">Điểm cao</button>
+          </div>
+          <select id="time-select" aria-label="Khoảng thời gian" class="bg-slate-50 border border-slate-200 rounded-lg text-[11px] font-medium text-slate-700 px-2 py-1 focus:outline-none focus:border-blue-500">
+            <option value="ALL">Mọi ngày</option>
+            <option value="7">7 ngày qua</option>
+            <option value="30">30 ngày qua</option>
+          </select>
+        </div>
+
+        <!-- Active Filter Banner -->
+        <div id="filter-status" class="hidden flex items-center justify-between bg-slate-200/70 rounded-lg px-3 py-1.5 text-[11px] text-slate-700">
+          <span id="filter-status-text">Đang lọc...</span>
+          <button id="btn-reset-filters" type="button" class="font-semibold text-blue-700 hover:underline">Đặt lại</button>
+        </div>
+
+        <!-- Feed List -->
+        <div id="feed-list" class="space-y-2.5"></div>
+      </section>
+
+      <!-- TAB 2: CẢNH BÁO NÓNG -->
+      <section id="view-alerts" class="hidden p-3.5 space-y-3">
+        <div class="bg-gradient-to-r from-red-600 to-rose-600 text-white rounded-2xl p-3.5 shadow-sm">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <p class="text-[11px] uppercase tracking-wider font-semibold text-red-100">Trung tâm cảnh báo sớm</p>
+              <h2 class="text-base font-bold mt-0.5">Ưu tiên xử lý tại Khánh Hòa</h2>
+              <p class="text-xs text-red-50 mt-1">Tự động gom các tin đạt từ 45 điểm trở lên (ngừng việc, nợ lương, chậm đóng BHXH, lao động nước ngoài).</p>
+            </div>
+            <button id="btn-simulate-push" type="button" class="shrink-0 bg-white/20 hover:bg-white/30 text-white text-[11px] font-semibold px-2.5 py-1.5 rounded-lg transition">
+              Thử Push
+            </button>
+          </div>
+        </div>
+
+        <div id="alerts-list" class="space-y-2.5"></div>
+      </section>
+
+      <!-- TAB 3: ĐÃ LƯU -->
+      <section id="view-saved" class="hidden p-3.5 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-bold text-slate-800">Tin đã lưu theo dõi</h2>
+          <span id="saved-count-label" class="text-xs text-slate-500">0 bài viết</span>
+        </div>
+        <div id="saved-list" class="space-y-2.5"></div>
+      </section>
+
+      <!-- TAB 4: CÀI ĐẶT -->
+      <section id="view-settings" class="hidden p-3.5 space-y-4">
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 space-y-3">
+          <h2 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+            <i data-lucide="sliders-horizontal" class="w-4 h-4 text-blue-600"></i>
+            Ngưỡng nhận thông báo đẩy
+          </h2>
+          <div class="space-y-2">
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+              <div>
+                <p class="text-xs font-semibold text-slate-800">Khẩn cấp (75 – 100 điểm)</p>
+                <p class="text-[11px] text-slate-500">Đình công, ngừng việc tập thể, nợ lương, tai nạn</p>
+              </div>
+              <input id="cfg-urgent" type="checkbox" checked class="w-4 h-4 accent-red-600" />
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+              <div>
+                <p class="text-xs font-semibold text-slate-800">Theo dõi (45 – 74 điểm)</p>
+                <p class="text-[11px] text-slate-500">Nghị định mới, thanh tra BHXH, lao động nước ngoài</p>
+              </div>
+              <input id="cfg-watch" type="checkbox" checked class="w-4 h-4 accent-amber-500" />
+            </label>
+            <label class="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+              <div>
+                <p class="text-xs font-semibold text-slate-800">Thường kỳ (&lt; 45 điểm)</p>
+                <p class="text-[11px] text-slate-500">Tin tổng hợp việc làm, tuyên truyền cuối ngày</p>
+              </div>
+              <input id="cfg-normal" type="checkbox" class="w-4 h-4 accent-blue-600" />
+            </label>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 space-y-3">
+          <h2 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+            <i data-lucide="tag" class="w-4 h-4 text-blue-600"></i>
+            Từ khóa theo dõi riêng (Tô sáng trên bảng tin)
+          </h2>
+          <form id="custom-kw-form" class="flex gap-2">
+            <input id="custom-kw-input" type="text" placeholder="Ví dụ: Suối Dầu, Mai Linh, thưởng Tết..." class="flex-1 text-xs border border-slate-300 rounded-xl px-3 py-2 focus:outline-none focus:border-blue-500" />
+            <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-3.5 py-2 rounded-xl transition">Thêm</button>
+          </form>
+          <div id="custom-kw-list" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <div class="bg-slate-100 rounded-2xl border border-slate-200 p-3.5 text-xs text-slate-600 space-y-1.5">
+          <p class="font-semibold text-slate-800">Kết nối dữ liệu thật từ Python</p>
+          <p>Chạy lệnh <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200 text-[11px]">python3 khanh_hoa_labor_monitor.py --live</code> trên máy của bạn để tạo file <code class="bg-white px-1.5 py-0.5 rounded border border-slate-200 text-[11px]">khanh_hoa_alerts.json</code>, sau đó bấm nút <strong>Nạp JSON</strong> ở góc trên để xem ngay trên giao diện này.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 w-full max-w-md bg-white/95 backdrop-blur border-t border-slate-200 z-30 grid grid-cols-4 py-1.5 px-2">
+      <button type="button" data-tab="feed" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-blue-600 font-semibold">
+        <i data-lucide="newspaper" class="w-5 h-5"></i>
+        <span class="text-[10px]">Bảng tin</span>
+      </button>
+      <button type="button" data-tab="alerts" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-slate-500">
+        <i data-lucide="siren" class="w-5 h-5"></i>
+        <span class="text-[10px]">Cảnh báo</span>
+      </button>
+      <button type="button" data-tab="saved" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-slate-500 relative">
+        <i data-lucide="bookmark" class="w-5 h-5"></i>
+        <span class="text-[10px]">Đã lưu</span>
+      </button>
+      <button type="button" data-tab="settings" class="nav-btn flex flex-col items-center gap-0.5 py-1 text-slate-500">
+        <i data-lucide="settings" class="w-5 h-5"></i>
+        <span class="text-[10px]">Cài đặt</span>
+      </button>
+    </nav>
+
+    <!-- Detail Modal (Bottom Sheet) -->
+    <div id="detail-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-end sm:items-center justify-center">
+      <div class="w-full max-w-md bg-white rounded-t-3xl sm:rounded-2xl max-h-[88vh] flex flex-col shadow-2xl animate-slide-up overflow-hidden">
+        <div class="flex items-center justify-between px-4 py-3 border-b border-slate-200">
+          <div id="modal-badges" class="flex items-center gap-1.5"></div>
+          <button id="btn-close-modal" type="button" aria-label="Đóng chi tiết" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <div id="modal-body" class="p-4 overflow-y-auto space-y-3.5 text-sm"></div>
+        <div class="p-3.5 border-t border-slate-200 bg-slate-50 flex items-center gap-2">
+          <button id="btn-modal-bookmark" type="button" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-semibold hover:bg-slate-100 transition">
+            <i data-lucide="bookmark" class="w-4 h-4"></i>
+            <span>Lưu tin</span>
+          </button>
+          <a id="btn-modal-link" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold transition">
+            <span>Đọc bài gốc</span>
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simulated Push Notification Banner -->
+    <div id="push-banner" class="hidden fixed top-3 left-1/2 -translate-x-1/2 w-[calc(100%-1.5rem)] max-w-sm z-50 bg-slate-900 text-white rounded-2xl p-3 shadow-2xl border border-red-500/60 animate-slide-up">
+      <div class="flex items-start gap-2.5">
+        <div class="w-8 h-8 rounded-xl bg-red-600 flex items-center justify-center shrink-0">
+          <i data-lucide="siren" class="w-4 h-4 text-white"></i>
+        </div>
+        <div class="min-w-0 flex-1">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-red-400">Cảnh báo khẩn · Vừa xong</span>
+            <button id="btn-close-push" type="button" class="text-slate-400 hover:text-white">
+              <i data-lucide="x" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+          <p id="push-title" class="text-xs font-semibold mt-0.5 line-clamp-2"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="hidden fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-slate-800 text-white text-xs font-medium px-3.5 py-2 rounded-xl shadow-lg"></div>
+  </div>
+
+  <script>
+    const REF_NOW_MS = new Date("2026-12-12T10:30:00+07:00").getTime();
+
+    const INITIAL_ARTICLES = [
+      {
+        id: "art-tet-3",
+        title: "Khánh Hòa khảo sát lương, thưởng Tết 2027 tại doanh nghiệp",
+        summary: "LĐLĐ tỉnh Khánh Hòa thành lập 3 đoàn công tác kiểm tra chi trả lương tháng 12/2026, kế hoạch thưởng Tết Dương lịch và Tết Nguyên đán 2027, tình hình nợ lương và nợ BHXH tại doanh nghiệp.",
+        url: "https://laodong.vn/cong-doan/khanh-hoa-khao-sat-luong-thuong-tet-2027-tai-doanh-nghiep-1814863.ldo",
+        published: "10/12/2026",
+        published_iso: "2026-12-10T14:00:00+07:00",
+        source_name: "Báo Lao Động",
+        tier: "national_press",
+        total_score: 75,
+        alert_level: "KHẨN CẤP",
+        primary_topic: "Điểm nóng quan hệ lao động",
+        matched_topics: ["Điểm nóng quan hệ lao động", "Việc làm, Chính sách & Người có công"],
+        matched_keywords: ["nợ lương", "nợ bhxh", "thưởng tết", "khảo sát lương"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-luong-thuong-tet",
+        thread_title: "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
+        related_sources: []
+      },
+      {
+        id: "art-tet-2",
+        title: "Khánh Hòa: Doanh nghiệp vốn đầu tư nước ngoài thưởng Tết cao nhất 500 triệu đồng/người",
+        summary: "Sở Nội vụ tỉnh Khánh Hòa vừa công bố kết quả khảo sát 1.296 doanh nghiệp (84.556 lao động): năm 2026 không phát sinh nợ lương, lương bình quân đạt hơn 13 triệu đồng/tháng; thưởng Tết Nguyên đán 2027 bình quân 13,29 triệu đồng/người.",
+        url: "https://www.tinnhanhchungkhoan.vn/khanh-hoa-doanh-nghiep-von-dau-tu-nuoc-ngoai-thuong-tet-cao-nhat-500-trieu-dongnguoi-post402452.html",
+        published: "02/12/2026",
+        published_iso: "2026-12-02T10:00:00+07:00",
+        source_name: "Tin Nhanh Chứng Khoán",
+        tier: "national_press",
+        total_score: 65,
+        alert_level: "THEO DÕI",
+        primary_topic: "Việc làm, Chính sách & Người có công",
+        matched_topics: ["Việc làm, Chính sách & Người có công", "Điểm nóng quan hệ lao động"],
+        matched_keywords: ["sở nội vụ", "thưởng tết", "tiền lương", "khảo sát lương"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-luong-thuong-tet",
+        thread_title: "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
+        related_sources: []
+      },
+      {
+        id: "art-2",
+        title: "Sở Nội vụ Khánh Hòa yêu cầu doanh nghiệp báo cáo tình hình lương, thưởng Tết",
+        summary: "Sở Nội vụ yêu cầu các doanh nghiệp trên địa bàn tỉnh báo cáo tình hình lao động, tiền lương, nợ lương, quan hệ lao động năm 2026 và kế hoạch thưởng Tết Dương lịch, Tết Nguyên đán 2027 để tổng hợp báo cáo UBND tỉnh và Bộ Nội vụ.",
+        url: "https://baokhanhhoa.vn/xa-hoi/202611/so-noi-vu-khanh-hoa-yeu-cau-doanh-nghiep-bao-cao-tinh-hinh-luong-thuong-tet-d631fe6/",
+        published: "22/11/2026",
+        published_iso: "2026-11-22T09:17:00+07:00",
+        source_name: "Báo Khánh Hòa",
+        tier: "local",
+        total_score: 80,
+        alert_level: "KHẨN CẤP",
+        primary_topic: "Điểm nóng quan hệ lao động",
+        matched_topics: ["Điểm nóng quan hệ lao động", "Việc làm, Chính sách & Người có công"],
+        matched_keywords: ["nợ lương", "quan hệ lao động", "thưởng tết", "sở nội vụ"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-luong-thuong-tet",
+        thread_title: "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
+        related_sources: [
+          { source_name: "Báo Lao Động", url: "https://laodong.vn/cong-doan/khanh-hoa-bat-dau-ra-soat-phuong-an-luong-thuong-tet-2027-cho-nguoi-lao-dong-1804792.ldo" }
+        ]
+      },
+      {
+        id: "art-qd4074",
+        title: "Quyết định 4074/QĐ-UBND Khánh Hòa ban hành Quy chế tiền thưởng cán bộ, công chức, lao động",
+        summary: "UBND tỉnh Khánh Hòa ban hành Quy chế thực hiện chế độ tiền thưởng đối với cán bộ, công chức và người lao động trên địa bàn tỉnh theo đề nghị của Giám đốc Sở Nội vụ.",
+        url: "https://luatvietnam.vn/lao-dong/quyet-dinh-4074-qd-ubnd-khanh-hoa-2026-quy-che-tien-thuong-can-bo-cong-chuc-lao-dong-459113-d2.html",
+        published: "04/12/2026",
+        published_iso: "2026-12-04T10:00:00+07:00",
+        source_name: "UBND Khánh Hòa / LuậtVN",
+        tier: "local",
+        total_score: 55,
+        alert_level: "THEO DÕI",
+        primary_topic: "Việc làm, Chính sách & Người có công",
+        matched_topics: ["Việc làm, Chính sách & Người có công"],
+        matched_keywords: ["tiền thưởng", "sở nội vụ", "quyết định"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-luong-thuong-tet",
+        thread_title: "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
+        related_sources: []
+      },
+      {
+        id: "art-4",
+        title: "Khánh Hòa trục xuất 04 công dân Nigeria quá hạn tạm trú thời gian dài tại Việt Nam",
+        summary: "Phòng Quản lý xuất nhập cảnh - Công an tỉnh Khánh Hòa phối hợp bàn giao, trục xuất 04 trường hợp mang quốc tịch Nigeria do vi phạm quy định về xuất nhập cảnh, cư trú tại địa phương.",
+        url: "https://congan.khanhhoa.gov.vn/vi/tin-an-ninh-trat-tu",
+        published: "10/12/2026",
+        published_iso: "2026-12-10T09:00:00+07:00",
+        source_name: "Công an tỉnh Khánh Hòa",
+        tier: "local",
+        total_score: 60,
+        alert_level: "THEO DÕI",
+        primary_topic: "An toàn & Lao động đặc thù",
+        matched_topics: ["An toàn & Lao động đặc thù"],
+        matched_keywords: ["quá hạn tạm trú", "xuất nhập cảnh"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-atvsld",
+        thread_title: "Chuỗi tin: An toàn lao động & Lao động nước ngoài",
+        related_sources: []
+      },
+      {
+        id: "art-8",
+        title: "Khánh Hòa ban hành Bộ tiêu chí “Doanh nghiệp thân thiện với người lao động lớn tuổi”",
+        summary: "UBND tỉnh giao Sở Nội vụ chủ trì hướng dẫn doanh nghiệp tự đánh giá theo 5 nhóm tiêu chí về tuyển dụng, điều kiện làm việc an toàn, đào tạo kỹ năng và bảo đảm BHXH, BHYT cho lao động trung niên, cao tuổi.",
+        url: "https://baokhanhhoa.vn/xa-hoi/202612/khanh-hoa-ban-hanh-bo-tieu-chi-doanh-nghiep-than-thien-voi-nguoi-lao-dong-lon-tuoi-a12081c/",
+        published: "10/12/2026",
+        published_iso: "2026-12-10T17:19:00+07:00",
+        source_name: "Báo Khánh Hòa",
+        tier: "local",
+        total_score: 40,
+        alert_level: "THƯỜNG KỲ",
+        primary_topic: "Việc làm, Chính sách & Người có công",
+        matched_topics: ["Việc làm, Chính sách & Người có công", "Bảo hiểm & Chế độ"],
+        matched_keywords: ["tuyển dụng", "bhxh", "bhyt", "sở nội vụ"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "",
+        thread_title: "",
+        related_sources: [
+          { source_name: "Báo Lao Động", url: "https://laodong.vn/cong-doan/khanh-hoa-co-bo-tieu-chi-doanh-nghiep-than-thien-voi-lao-dong-lon-tuoi-1814593.ldo" }
+        ]
+      },
+      {
+        id: "art-7",
+        title: "Mức hưởng trợ cấp, phụ cấp ưu đãi người có công với cách mạng theo Nghị định 321/2026/NĐ-CP",
+        summary: "Quy định chi tiết 04 phụ lục mức hưởng trợ cấp, phụ cấp ưu đãi hằng tháng và một lần đối với người có công với cách mạng, thân nhân liệt sĩ và thương binh theo Pháp lệnh 05/2026/UBTVQH16.",
+        url: "https://luatvietnam.vn/linh-vuc-khac/muc-huong-tro-cap-phu-cap-uu-dai-nguoi-co-cong-voi-cach-mang-moi-nhat-883-116705-article.html",
+        published: "09/12/2026",
+        published_iso: "2026-12-09T13:06:00+07:00",
+        source_name: "Chính sách Trung ương",
+        tier: "central",
+        total_score: 55,
+        alert_level: "THEO DÕI",
+        primary_topic: "Việc làm, Chính sách & Người có công",
+        matched_topics: ["Việc làm, Chính sách & Người có công"],
+        matched_keywords: ["nghị định", "người có công", "trợ cấp", "thương binh"],
+        matched_locations: [],
+        is_central_policy: true,
+        thread_id: "thread-nguoi-co-cong",
+        thread_title: "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
+        related_sources: [
+          { source_name: "Báo Chính phủ", url: "https://baochinhphu.vn/bo-noi-vu-de-xuat-tang-nhieu-che-do-uu-dai-doi-voi-nguoi-co-cong-tu-nam-2026-102260604105922733.htm" }
+        ]
+      },
+      {
+        id: "art-5",
+        title: "Bảo hiểm thất nghiệp tại Khánh Hòa: Tuyên truyền tích cực, nhiều lao động học nghề mới",
+        summary: "Trong quý III/2026, toàn tỉnh Khánh Hòa có 4.802 lao động hưởng trợ cấp thất nghiệp (giảm 1.030 người so với quý II). 100% lao động được tư vấn việc làm, 543 người có việc làm mới và 436 người được hỗ trợ học nghề.",
+        url: "https://danviet.vn/bao-hiem-that-nghiep-tai-khanh-hoa-tuyen-truyen-tich-cuc-nhieu-lao-dong-hoc-nghe-moi-d1479796.html",
+        published: "03/12/2026",
+        published_iso: "2026-12-03T16:05:00+07:00",
+        source_name: "Báo Dân Việt",
+        tier: "national_press",
+        total_score: 60,
+        alert_level: "THEO DÕI",
+        primary_topic: "Bảo hiểm & Chế độ",
+        matched_topics: ["Bảo hiểm & Chế độ", "Việc làm, Chính sách & Người có công"],
+        matched_keywords: ["bảo hiểm thất nghiệp", "trợ cấp thất nghiệp", "việc làm"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "",
+        thread_title: "",
+        related_sources: []
+      },
+      {
+        id: "art-6",
+        title: "Công văn 2813/BHXH-QLT thông báo mức lương tối thiểu năm 2027 tại tỉnh Khánh Hòa",
+        summary: "Ngày 02/12/2026, BHXH tỉnh Khánh Hòa ban hành Công văn 2813/BHXH-QLT thông báo mức lương tối thiểu năm 2027 đối với người lao động làm việc theo hợp đồng lao động, căn cứ Nghị định 399/2026/NĐ-CP.",
+        url: "https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-2813bhxh-qlt-thong-bao-muc-luong-toi-thieu-nam-2027-doi-voi-nld-lam-viec-theo-hdld-tai-tin-238616.html",
+        published: "02/12/2026",
+        published_iso: "2026-12-02T09:00:00+07:00",
+        source_name: "BHXH Khánh Hòa",
+        tier: "local",
+        total_score: 55,
+        alert_level: "THEO DÕI",
+        primary_topic: "Việc làm, Chính sách & Người có công",
+        matched_topics: ["Việc làm, Chính sách & Người có công", "Bảo hiểm & Chế độ"],
+        matched_keywords: ["lương tối thiểu", "hợp đồng lao động", "bhxh"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "",
+        thread_title: "",
+        related_sources: []
+      },
+      {
+        id: "art-3",
+        title: "Khánh Hòa có 820 đơn vị trốn đóng BHXH, số tiền hơn 158 tỉ đồng",
+        summary: "Đến hết tháng 10/2026, tổng số nợ BHXH, BHYT, BHTN và BHTNLĐ-BNN trên địa bàn tỉnh Khánh Hòa đạt 344,645 tỉ đồng; riêng khối trốn đóng có 820 đơn vị với số tiền hơn 158,5 tỉ đồng. BHXH tỉnh đã kiểm tra 182 doanh nghiệp.",
+        url: "https://laodong.vn/cong-doan/khanh-hoa-co-820-don-vi-tron-dong-bhxh-so-tien-hon-158-ti-dong-1808854.ldo",
+        published: "30/11/2026",
+        published_iso: "2026-11-30T13:00:00+07:00",
+        source_name: "Báo Lao Động",
+        tier: "national_press",
+        total_score: 75,
+        alert_level: "KHẨN CẤP",
+        primary_topic: "Bảo hiểm & Chế độ",
+        matched_topics: ["Bảo hiểm & Chế độ"],
+        matched_keywords: ["trốn đóng bảo hiểm", "nợ bhxh", "bhyt", "bhtn"],
+        matched_locations: ["khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-no-bhxh",
+        thread_title: "Chuỗi tin: Xử lý nợ & trốn đóng BHXH Khánh Hòa",
+        related_sources: [
+          { source_name: "Chuyên trang An sinh", url: "https://ansinh.tapchikinhtetaichinh.vn/khanh-hoa-hon-1-900-doanh-nghiep-cham-dong-tron-dong-bao-hiem-xa-hoi-cua-nguoi-lao-dong-170196.html" }
+        ]
+      },
+      {
+        id: "art-1",
+        title: "Công ty Mai Linh Nha Trang tiếp tục bị xử phạt vì vi phạm nghĩa vụ đóng bảo hiểm",
+        summary: "Tính đến ngày 25/9/2026, Công ty TNHH Mai Linh Nha Trang còn nợ hơn 1,072 tỉ đồng các khoản bảo hiểm; Chi nhánh Công ty CP Tập đoàn Mai Linh tại Nha Trang còn nợ hơn 5,3 tỉ đồng, ảnh hưởng trực tiếp quyền lợi người lao động.",
+        url: "https://congdoanvietnam.vn/quan-he-lao-dong/cong-ty-mai-linh-nha-trang-tiep-tuc-bi-xu-phat-vi-vi-pham-nghia-vu-dong-bao-hiem-48854.tld",
+        published: "21/11/2026",
+        published_iso: "2026-11-21T10:00:00+07:00",
+        source_name: "Cổng TTĐT Công đoàn VN",
+        tier: "national_press",
+        total_score: 80,
+        alert_level: "KHẨN CẤP",
+        primary_topic: "Điểm nóng quan hệ lao động",
+        matched_topics: ["Điểm nóng quan hệ lao động", "Bảo hiểm & Chế độ"],
+        matched_keywords: ["nợ bảo hiểm", "vi phạm nghĩa vụ đóng bảo hiểm"],
+        matched_locations: ["nha trang", "khánh hòa"],
+        is_central_policy: false,
+        thread_id: "thread-no-bhxh",
+        thread_title: "Chuỗi tin: Xử lý nợ & trốn đóng BHXH Khánh Hòa",
+        related_sources: [
+          { source_name: "Chuyên trang An sinh", url: "https://ansinh.tapchikinhtetaichinh.vn/xu-phat-vi-pham-hanh-chinh-nhieu-doanh-nghiep-no-bao-hiem-xa-hoi-172117.html" }
+        ]
+      }
+    ];
+
+    const TOPICS = [
+      "Tất cả",
+      "Điểm nóng quan hệ lao động",
+      "An toàn & Lao động đặc thù",
+      "Bảo hiểm & Chế độ",
+      "Việc làm, Chính sách & Người có công"
+    ];
+
+    const LEVELS = ["Tất cả", "KHẨN CẤP", "THEO DÕI", "THƯỜNG KỲ"];
+
+    const state = {
+      articles: [...INITIAL_ARTICLES],
+      activeTab: "feed",
+      selectedTopic: "Tất cả",
+      selectedLevel: "Tất cả",
+      selectedTier: "ALL",
+      sortMode: "hybrid",    // "hybrid" | "newest" | "score"
+      timeWindow: "ALL",     // "ALL" | "7" | "30"
+      searchQuery: "",
+      savedIds: [],
+      customKeywords: ["Mai Linh", "thưởng Tết", "Suối Dầu"],
+      prefs: { urgent: true, watch: true, normal: false },
+      activeArticleId: null
+    };
+
+    function parseArticleDateMs(article) {
+      if (article.published_iso) {
+        const ms = Date.parse(article.published_iso);
+        if (!Number.isNaN(ms)) return ms;
+      }
+      const parts = String(article.published || "").split("/");
+      if (parts.length === 3) {
+        const iso = `${parts[2]}-${parts[1].padStart(2, "0")}-${parts[0].padStart(2, "0")}T00:00:00+07:00`;
+        const ms = Date.parse(iso);
+        if (!Number.isNaN(ms)) return ms;
+      }
+      return REF_NOW_MS;
+    }
+
+    function getEffectiveScore(article) {
+      if (typeof article.effective_score === "number") return article.effective_score;
+      const ageDays = Math.max(0, (REF_NOW_MS - parseArticleDateMs(article)) / 86400000);
+      const decay = ageDays <= 3 ? 0 : Math.floor((ageDays - 3) * 4);
+      return Math.max(0, Number(article.total_score || 0) - decay);
+    }
+
+    function loadPersistedState() {
+      try {
+        const saved = localStorage.getItem("kh_saved_ids");
+        if (saved) state.savedIds = JSON.parse(saved);
+        const kws = localStorage.getItem("kh_custom_kws");
+        if (kws) state.customKeywords = JSON.parse(kws);
+        const prefs = localStorage.getItem("kh_prefs");
+        if (prefs) state.prefs = JSON.parse(prefs);
+      } catch (e) {
+        // Bỏ qua nếu môi trường chặn localStorage
+      }
+    }
+
+    function savePersistedState() {
+      try {
+        localStorage.setItem("kh_saved_ids", JSON.stringify(state.savedIds));
+        localStorage.setItem("kh_custom_kws", JSON.stringify(state.customKeywords));
+        localStorage.setItem("kh_prefs", JSON.stringify(state.prefs));
+      } catch (e) {
+        // Bỏ qua
+      }
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 2600);
+    }
+
+    function getLevelStyle(level) {
+      if (level === "KHẨN CẤP") {
+        return {
+          badge: "bg-red-100 text-red-700 border-red-200",
+          border: "border-l-4 border-l-red-500",
+          dot: "bg-red-500"
+        };
+      }
+      if (level === "THEO DÕI") {
+        return {
+          badge: "bg-amber-100 text-amber-800 border-amber-200",
+          border: "border-l-4 border-l-amber-500",
+          dot: "bg-amber-500"
+        };
+      }
+      return {
+        badge: "bg-emerald-50 text-emerald-700 border-emerald-200",
+        border: "border-l-4 border-l-emerald-500",
+        dot: "bg-emerald-500"
+      };
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function formatVietnameseTitle(str) {
+      return String(str || "")
+        .split(" ")
+        .map((w) => (w ? w.charAt(0).toUpperCase() + w.slice(1) : ""))
+        .join(" ");
+    }
+
+    function matchesCustomKeyword(article) {
+      const text = (article.title + " " + (article.summary || "")).toLowerCase();
+      return state.customKeywords.filter((k) => k && text.includes(k.toLowerCase()));
+    }
+
+    function getThreadSiblings(article) {
+      if (!article.thread_id) return [];
+      return state.articles
+        .filter((a) => a.thread_id === article.thread_id)
+        .sort((a, b) => parseArticleDateMs(b) - parseArticleDateMs(a));
+    }
+
+    function getFilteredArticles() {
+      const q = state.searchQuery.trim().toLowerCase();
+      const filtered = state.articles.filter((a) => {
+        if (state.selectedTopic !== "Tất cả") {
+          const inPrimary = a.primary_topic === state.selectedTopic;
+          const inMatched = Array.isArray(a.matched_topics) && a.matched_topics.includes(state.selectedTopic);
+          if (!inPrimary && !inMatched) return false;
+        }
+        if (state.selectedLevel !== "Tất cả" && a.alert_level !== state.selectedLevel) {
+          return false;
+        }
+        if (state.selectedTier === "central" && !a.is_central_policy && a.tier !== "central") {
+          return false;
+        }
+        if (state.selectedTier === "local_press" && (a.is_central_policy || a.tier === "central")) {
+          return false;
+        }
+        if (state.timeWindow !== "ALL") {
+          const daysLimit = Number(state.timeWindow);
+          const ageDays = (REF_NOW_MS - parseArticleDateMs(a)) / 86400000;
+          if (ageDays > daysLimit) return false;
+        }
+        if (q) {
+          const hay = [
+            a.title,
+            a.summary || "",
+            a.source_name,
+            a.thread_title || "",
+            ...(a.matched_keywords || []),
+            ...(a.matched_locations || [])
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      return filtered.sort((a, b) => {
+        if (state.sortMode === "newest") {
+          return parseArticleDateMs(b) - parseArticleDateMs(a);
+        }
+        if (state.sortMode === "score") {
+          return b.total_score - a.total_score || parseArticleDateMs(b) - parseArticleDateMs(a);
+        }
+        // Mặc định: hybrid (Time-Decay hiệu dụng)
+        return getEffectiveScore(b) - getEffectiveScore(a) || parseArticleDateMs(b) - parseArticleDateMs(a);
+      });
+    }
+
+    function renderCard(article) {
+      const st = getLevelStyle(article.alert_level);
+      const isSaved = state.savedIds.includes(article.id);
+      const customHits = matchesCustomKeyword(article);
+      const relatedCount = (article.related_sources || []).length;
+      const threadCount = getThreadSiblings(article).length;
+      const effScore = getEffectiveScore(article);
+      const locText = article.is_central_policy
+        ? "Chính sách Trung ương"
+        : (article.matched_locations && article.matched_locations.length
+            ? article.matched_locations.map(formatVietnameseTitle).join(", ")
+            : "Khánh Hòa");
+
+      return `
+        <article data-article-id="${escapeHtml(article.id)}" class="article-card cursor-pointer bg-white rounded-2xl border border-slate-200 ${st.border} p-3.5 shadow-2xs hover:shadow-md transition">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <div class="flex items-center gap-1.5 flex-wrap">
+              <span class="inline-flex items-center gap-1 text-[10px] font-bold px-2 py-0.5 rounded-full border ${st.badge}">
+                <span class="w-1.5 h-1.5 rounded-full ${st.dot}"></span>
+                ${escapeHtml(article.alert_level)} · ${effScore}đ
+              </span>
+              ${article.is_central_policy
+                ? '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200">Trung ương</span>'
+                : '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200">Khánh Hòa</span>'}
+              ${threadCount > 1
+                ? `<span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200"><i data-lucide="git-branch" class="w-3 h-3"></i>${threadCount} mốc</span>`
+                : ''}
+            </div>
+            <button type="button" data-bookmark-id="${escapeHtml(article.id)}" aria-label="Lưu bài viết" class="bookmark-btn p-1 rounded-lg hover:bg-slate-100 text-slate-400 ${isSaved ? 'text-blue-600' : ''}">
+              <i data-lucide="bookmark" class="w-4 h-4 ${isSaved ? 'fill-blue-600 text-blue-600' : ''}"></i>
+            </button>
+          </div>
+
+          <h3 class="text-[13.5px] font-semibold text-slate-900 leading-snug">${escapeHtml(article.title)}</h3>
+          ${article.summary ? `<p class="text-xs text-slate-600 mt-1.5 line-clamp-2 leading-relaxed">${escapeHtml(article.summary)}</p>` : ""}
+
+          ${customHits.length ? `
+            <div class="mt-2 flex items-center gap-1 flex-wrap">
+              <span class="text-[10px] font-semibold text-purple-700 bg-purple-50 border border-purple-200 px-1.5 py-0.5 rounded-md">
+                Khớp từ khóa riêng: ${escapeHtml(customHits.join(", "))}
+              </span>
+            </div>
+          ` : ""}
+
+          <div class="mt-2.5 pt-2 border-t border-slate-100 flex items-center justify-between gap-2 text-[11px] text-slate-500">
+            <div class="flex items-center gap-1.5 min-w-0 truncate">
+              <span class="font-medium text-slate-700 truncate">${escapeHtml(article.source_name)}</span>
+              ${relatedCount > 0 ? `<span class="shrink-0 bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded text-[10px] font-medium">+${relatedCount} báo trùng</span>` : ""}
+            </div>
+            <span class="shrink-0 font-medium text-slate-600">${escapeHtml(article.published || "")}</span>
+          </div>
+          <div class="mt-1 text-[10px] text-slate-400 truncate">
+            ${escapeHtml(article.primary_topic)} · ${escapeHtml(locText)}
+          </div>
+        </article>
+      `;
+    }
+
+    function renderKPIs() {
+      const urgentCount = state.articles.filter((a) => a.alert_level === "KHẨN CẤP").length;
+      const watchCount = state.articles.filter((a) => a.alert_level === "THEO DÕI").length;
+      const centralCount = state.articles.filter((a) => a.is_central_policy || a.tier === "central").length;
+
+      document.getElementById("kpi-urgent").textContent = urgentCount;
+      document.getElementById("kpi-watch").textContent = watchCount;
+      document.getElementById("kpi-central").textContent = centralCount;
+
+      const badge = document.getElementById("bell-badge");
+      if (urgentCount > 0) {
+        badge.textContent = urgentCount;
+        badge.classList.remove("hidden");
+      } else {
+        badge.classList.add("hidden");
+      }
+    }
+
+    function renderFilterPills() {
+      const topicWrap = document.getElementById("topic-pills");
+      topicWrap.innerHTML = TOPICS.map((t) => {
+        const active = state.selectedTopic === t;
+        const shortLabel = t === "Việc làm, Chính sách & Người có công"
+          ? "Việc làm & Người có công"
+          : t === "Điểm nóng quan hệ lao động"
+          ? "Điểm nóng QHLĐ"
+          : t === "An toàn & Lao động đặc thù"
+          ? "ATVSLĐ & LĐ đặc thù"
+          : t;
+        return `<button type="button" data-topic="${escapeHtml(t)}" class="topic-pill shrink-0 text-[11px] font-medium px-3 py-1.5 rounded-full border transition ${
+          active
+            ? "bg-slate-900 text-white border-slate-900"
+            : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
+        }">${escapeHtml(shortLabel)}</button>`;
+      }).join("");
+
+      const levelWrap = document.getElementById("level-pills");
+      levelWrap.innerHTML = LEVELS.map((lv) => {
+        const active = state.selectedLevel === lv;
+        return `<button type="button" data-level="${escapeHtml(lv)}" class="level-pill shrink-0 text-[11px] font-medium px-2.5 py-1 rounded-lg border transition ${
+          active
+            ? "bg-blue-600 text-white border-blue-600"
+            : "bg-white text-slate-600 border-slate-200 hover:bg-slate-100"
+        }">${escapeHtml(lv === "Tất cả" ? "Mọi mức" : lv)}</button>`;
+      }).join("");
+
+      document.querySelectorAll(".sort-pill").forEach((btn) => {
+        const active = btn.dataset.sort === state.sortMode;
+        btn.classList.toggle("bg-slate-900", active);
+        btn.classList.toggle("text-white", active);
+        btn.classList.toggle("font-semibold", active);
+        btn.classList.toggle("text-slate-600", !active);
+        btn.classList.toggle("font-medium", !active);
+      });
+
+      const hasFilter = state.selectedTopic !== "Tất cả"
+        || state.selectedLevel !== "Tất cả"
+        || state.selectedTier !== "ALL"
+        || state.timeWindow !== "ALL"
+        || state.searchQuery.trim() !== "";
+      const statusBox = document.getElementById("filter-status");
+      if (hasFilter) {
+        statusBox.classList.remove("hidden");
+        const filtered = getFilteredArticles();
+        document.getElementById("filter-status-text").textContent = `Hiển thị ${filtered.length}/${state.articles.length} tin khớp bộ lọc`;
+      } else {
+        statusBox.classList.add("hidden");
+      }
+    }
+
+    function renderFeed() {
+      const list = getFilteredArticles();
+      const container = document.getElementById("feed-list");
+      if (!list.length) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 text-center space-y-2">
+            <i data-lucide="search-x" class="w-8 h-8 text-slate-300 mx-auto"></i>
+            <p class="text-xs font-semibold text-slate-700">Không có bài viết nào khớp bộ lọc hiện tại</p>
+            <p class="text-[11px] text-slate-500">Thử mở rộng mốc thời gian hoặc chọn "Tất cả" chuyên đề.</p>
+          </div>
+        `;
+      } else {
+        container.innerHTML = list.map(renderCard).join("");
+      }
+    }
+
+    function renderAlerts() {
+      const q = state.searchQuery.trim().toLowerCase();
+      const items = state.articles
+        .filter((a) => {
+          if (a.alert_level === "KHẨN CẤP" && !state.prefs.urgent) return false;
+          if (a.alert_level === "THEO DÕI" && !state.prefs.watch) return false;
+          if (a.alert_level === "THƯỜNG KỲ" && !state.prefs.normal) return false;
+          if (q) {
+            const hay = (a.title + " " + (a.summary || "")).toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        })
+        .sort((a, b) => getEffectiveScore(b) - getEffectiveScore(a));
+
+      const container = document.getElementById("alerts-list");
+      container.innerHTML = items.length
+        ? items.map(renderCard).join("")
+        : `<div class="bg-white rounded-2xl border border-slate-200 p-6 text-center text-xs text-slate-500">Chưa có cảnh báo nào theo ngưỡng bạn bật trong Cài đặt.</div>`;
+    }
+
+    function renderSaved() {
+      const saved = state.articles.filter((a) => state.savedIds.includes(a.id));
+      document.getElementById("saved-count-label").textContent = `${saved.length} bài viết`;
+      const container = document.getElementById("saved-list");
+      container.innerHTML = saved.length
+        ? saved.map(renderCard).join("")
+        : `
+          <div class="bg-white rounded-2xl border border-slate-200 p-6 text-center space-y-1.5">
+            <i data-lucide="bookmark" class="w-8 h-8 text-slate-300 mx-auto"></i>
+            <p class="text-xs font-semibold text-slate-700">Chưa có bài viết nào được lưu</p>
+            <p class="text-[11px] text-slate-500">Nhấn biểu tượng đánh dấu trên từng tin để lưu theo dõi sau.</p>
+          </div>
+        `;
+    }
+
+    function renderSettings() {
+      document.getElementById("cfg-urgent").checked = state.prefs.urgent;
+      document.getElementById("cfg-watch").checked = state.prefs.watch;
+      document.getElementById("cfg-normal").checked = state.prefs.normal;
+
+      const kwList = document.getElementById("custom-kw-list");
+      kwList.innerHTML = state.customKeywords.map((kw, idx) => `
+        <span class="inline-flex items-center gap-1 bg-purple-50 text-purple-700 border border-purple-200 text-xs font-medium px-2.5 py-1 rounded-full">
+          ${escapeHtml(kw)}
+          <button type="button" data-remove-kw="${idx}" aria-label="Xóa từ khóa" class="hover:text-purple-950">
+            <i data-lucide="x" class="w-3 h-3"></i>
+          </button>
+        </span>
+      `).join("");
+    }
+
+    function switchTab(tab) {
+      state.activeTab = tab;
+      ["feed", "alerts", "saved", "settings"].forEach((t) => {
+        document.getElementById(`view-${t}`).classList.toggle("hidden", t !== tab);
+      });
+      document.getElementById("search-container").classList.toggle("hidden", tab === "saved" || tab === "settings");
+      document.querySelectorAll(".nav-btn").forEach((btn) => {
+        const isCurrent = btn.dataset.tab === tab;
+        btn.classList.toggle("text-blue-600", isCurrent);
+        btn.classList.toggle("font-semibold", isCurrent);
+        btn.classList.toggle("text-slate-500", !isCurrent);
+      });
+      renderAll();
+    }
+
+    function openDetailModal(articleId) {
+      const article = state.articles.find((a) => a.id === articleId);
+      if (!article) return;
+      state.activeArticleId = articleId;
+      const st = getLevelStyle(article.alert_level);
+      const isSaved = state.savedIds.includes(article.id);
+      const effScore = getEffectiveScore(article);
+      const siblings = getThreadSiblings(article);
+
+      document.getElementById("modal-badges").innerHTML = `
+        <span class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${st.badge}">
+          ${escapeHtml(article.alert_level)} · ${effScore}đ hiệu dụng (gốc ${article.total_score}đ)
+        </span>
+        <span class="text-[11px] font-medium text-slate-500">${escapeHtml(article.published || "")}</span>
+      `;
+
+      const kws = (article.matched_keywords || []).map((k) =>
+        `<span class="bg-slate-100 text-slate-700 text-[11px] px-2 py-0.5 rounded-md border border-slate-200">${escapeHtml(k)}</span>`
+      ).join("");
+
+      const threadHtml = siblings.length > 1
+        ? `
+          <div class="bg-indigo-50/70 rounded-xl p-3 border border-indigo-200 space-y-2">
+            <p class="text-xs font-bold text-indigo-900 flex items-center gap-1.5">
+              <i data-lucide="git-branch" class="w-3.5 h-3.5 text-indigo-600"></i>
+              ${escapeHtml(article.thread_title || "Chuỗi diễn biến liên quan")}
+            </p>
+            <div class="space-y-1.5 border-l-2 border-indigo-300 pl-3">
+              ${siblings.map((sib) => {
+                const isCurrent = sib.id === article.id;
+                return `
+                  <button type="button" data-jump-id="${escapeHtml(sib.id)}" class="w-full text-left block rounded-lg px-2 py-1.5 transition ${isCurrent ? 'bg-indigo-100 font-semibold text-indigo-950' : 'hover:bg-white text-slate-700'}">
+                    <span class="text-[10px] font-bold text-indigo-600 block">${escapeHtml(sib.published)} · ${escapeHtml(sib.source_name)}</span>
+                    <span class="text-xs leading-snug line-clamp-2">${escapeHtml(sib.title)}</span>
+                  </button>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `
+        : "";
+
+      const relatedHtml = (article.related_sources || []).length
+        ? `
+          <div class="bg-slate-50 rounded-xl p-3 border border-slate-200 space-y-1.5">
+            <p class="text-xs font-semibold text-slate-700">Các nguồn khác cùng đưa tin sự kiện này:</p>
+            ${article.related_sources.map((r) => `
+              <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between text-xs text-blue-600 hover:underline py-0.5">
+                <span>${escapeHtml(r.source_name)}</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            `).join("")}
+          </div>
+        `
+        : "";
+
+      document.getElementById("modal-body").innerHTML = `
+        <div>
+          <p class="text-[11px] font-semibold text-blue-600 mb-1">${escapeHtml(article.primary_topic)}</p>
+          <h3 class="text-base font-bold text-slate-900 leading-snug">${escapeHtml(article.title)}</h3>
+          <p class="text-xs text-slate-500 mt-1">Nguồn chính: <strong class="text-slate-700">${escapeHtml(article.source_name)}</strong></p>
+        </div>
+        <p class="text-xs text-slate-700 leading-relaxed bg-slate-50 p-3 rounded-xl border border-slate-200">
+          ${escapeHtml(article.summary || "Chưa có đoạn tóm tắt chi tiết trong luồng RSS. Vui lòng mở bài gốc để xem toàn văn.")}
+        </p>
+        ${threadHtml}
+        <div>
+          <p class="text-xs font-semibold text-slate-700 mb-1.5">Từ khóa kích hoạt bộ lọc:</p>
+          <div class="flex flex-wrap gap-1.5">${kws || '<span class="text-xs text-slate-400">Không có</span>'}</div>
+        </div>
+        ${relatedHtml}
+      `;
+
+      const bmBtn = document.getElementById("btn-modal-bookmark");
+      bmBtn.querySelector("span").textContent = isSaved ? "Bỏ lưu tin" : "Lưu tin";
+      document.getElementById("btn-modal-link").href = article.url;
+      document.getElementById("detail-modal").classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleBookmark(articleId) {
+      const idx = state.savedIds.indexOf(articleId);
+      if (idx >= 0) {
+        state.savedIds.splice(idx, 1);
+        showToast("Đã bỏ khỏi danh sách đã lưu");
+      } else {
+        state.savedIds.push(articleId);
+        showToast("Đã lưu tin để theo dõi");
+      }
+      savePersistedState();
+      renderAll();
+      if (state.activeArticleId === articleId && !document.getElementById("detail-modal").classList.contains("hidden")) {
+        openDetailModal(articleId);
+      }
+    }
+
+    function renderAll() {
+      renderKPIs();
+      renderFilterPills();
+      renderFeed();
+      renderAlerts();
+      renderSaved();
+      renderSettings();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.addEventListener("click", (e) => {
+      const jumpBtn = e.target.closest("[data-jump-id]");
+      if (jumpBtn) {
+        openDetailModal(jumpBtn.dataset.jumpId);
+        return;
+      }
+
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        e.stopPropagation();
+        toggleBookmark(bmBtn.dataset.bookmarkId);
+        return;
+      }
+
+      const card = e.target.closest(".article-card");
+      if (card) {
+        openDetailModal(card.dataset.articleId);
+        return;
+      }
+
+      const topicPill = e.target.closest(".topic-pill");
+      if (topicPill) {
+        state.selectedTopic = topicPill.dataset.topic;
+        renderAll();
+        return;
+      }
+
+      const levelPill = e.target.closest(".level-pill");
+      if (levelPill) {
+        state.selectedLevel = levelPill.dataset.level;
+        renderAll();
+        return;
+      }
+
+      const sortPill = e.target.closest(".sort-pill");
+      if (sortPill) {
+        state.sortMode = sortPill.dataset.sort;
+        renderAll();
+        return;
+      }
+
+      const kpiBtn = e.target.closest(".kpi-btn");
+      if (kpiBtn) {
+        if (kpiBtn.dataset.quickLevel) {
+          state.selectedLevel = state.selectedLevel === kpiBtn.dataset.quickLevel ? "Tất cả" : kpiBtn.dataset.quickLevel;
+          state.selectedTier = "ALL";
+        } else if (kpiBtn.dataset.quickTier) {
+          state.selectedTier = state.selectedTier === kpiBtn.dataset.quickTier ? "ALL" : kpiBtn.dataset.quickTier;
+          state.selectedLevel = "Tất cả";
+        }
+        document.getElementById("tier-select").value = state.selectedTier;
+        renderAll();
+        return;
+      }
+
+      const navBtn = e.target.closest(".nav-btn");
+      if (navBtn) {
+        switchTab(navBtn.dataset.tab);
+        return;
+      }
+
+      const rmKw = e.target.closest("[data-remove-kw]");
+      if (rmKw) {
+        const idx = Number(rmKw.dataset.removeKw);
+        state.customKeywords.splice(idx, 1);
+        savePersistedState();
+        renderAll();
+      }
+    });
+
+    document.getElementById("tier-select").addEventListener("change", (e) => {
+      state.selectedTier = e.target.value;
+      renderAll();
+    });
+
+    document.getElementById("time-select").addEventListener("change", (e) => {
+      state.timeWindow = e.target.value;
+      renderAll();
+    });
+
+    document.getElementById("search-input").addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      document.getElementById("btn-clear-search").classList.toggle("hidden", !state.searchQuery);
+      renderAll();
+    });
+
+    document.getElementById("btn-clear-search").addEventListener("click", () => {
+      state.searchQuery = "";
+      document.getElementById("search-input").value = "";
+      document.getElementById("btn-clear-search").classList.add("hidden");
+      renderAll();
+    });
+
+    document.getElementById("btn-reset-filters").addEventListener("click", () => {
+      state.selectedTopic = "Tất cả";
+      state.selectedLevel = "Tất cả";
+      state.selectedTier = "ALL";
+      state.timeWindow = "ALL";
+      state.searchQuery = "";
+      document.getElementById("search-input").value = "";
+      document.getElementById("tier-select").value = "ALL";
+      document.getElementById("time-select").value = "ALL";
+      document.getElementById("btn-clear-search").classList.add("hidden");
+      renderAll();
+    });
+
+    document.getElementById("btn-bell").addEventListener("click", () => switchTab("alerts"));
+
+    document.getElementById("btn-close-modal").addEventListener("click", () => {
+      document.getElementById("detail-modal").classList.add("hidden");
+    });
+
+    document.getElementById("detail-modal").addEventListener("click", (e) => {
+      if (e.target.id === "detail-modal") {
+        document.getElementById("detail-modal").classList.add("hidden");
+      }
+    });
+
+    document.getElementById("btn-modal-bookmark").addEventListener("click", () => {
+      if (state.activeArticleId) toggleBookmark(state.activeArticleId);
+    });
+
+    document.getElementById("btn-simulate-push").addEventListener("click", () => {
+      const urgent = state.articles.find((a) => a.alert_level === "KHẨN CẤP") || state.articles[0];
+      if (!urgent) return;
+      document.getElementById("push-title").textContent = `[${getEffectiveScore(urgent)}đ] ${urgent.title}`;
+      const banner = document.getElementById("push-banner");
+      banner.classList.remove("hidden");
+      clearTimeout(window.__pushTimer);
+      window.__pushTimer = setTimeout(() => banner.classList.add("hidden"), 5000);
+    });
+
+    document.getElementById("btn-close-push").addEventListener("click", () => {
+      document.getElementById("push-banner").classList.add("hidden");
+    });
+
+    ["cfg-urgent", "cfg-watch", "cfg-normal"].forEach((id) => {
+      document.getElementById(id).addEventListener("change", () => {
+        state.prefs = {
+          urgent: document.getElementById("cfg-urgent").checked,
+          watch: document.getElementById("cfg-watch").checked,
+          normal: document.getElementById("cfg-normal").checked
+        };
+        savePersistedState();
+        renderAlerts();
+        showToast("Đã cập nhật ngưỡng thông báo");
+      });
+    });
+
+    document.getElementById("custom-kw-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("custom-kw-input");
+      const val = input.value.trim();
+      if (!val) return;
+      if (!state.customKeywords.includes(val)) {
+        state.customKeywords.push(val);
+        savePersistedState();
+        renderAll();
+        showToast(`Đã thêm từ khóa "${val}"`);
+      }
+      input.value = "";
+    });
+
+    document.getElementById("json-upload").addEventListener("change", (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result));
+          const items = Array.isArray(parsed) ? parsed : parsed.items;
+          if (!Array.isArray(items) || !items.length) {
+            showToast("File JSON không có danh sách tin hợp lệ");
+            return;
+          }
+          state.articles = items.map((item, idx) => ({
+            id: item.url || `json-${idx}`,
+            title: item.title || "Chưa có tiêu đề",
+            summary: item.summary || "",
+            url: item.url || "#",
+            published: item.published || "",
+            published_iso: item.published_iso || "",
+            source_name: item.source_name || "Nguồn RSS",
+            tier: item.tier || "local",
+            total_score: Number(item.total_score || 50),
+            effective_score: typeof item.effective_score === "number" ? item.effective_score : undefined,
+            alert_level: item.alert_level || "THEO DÕI",
+            primary_topic: item.primary_topic || "Việc làm, Chính sách & Người có công",
+            matched_topics: item.matched_topics || [],
+            matched_keywords: item.matched_keywords || [],
+            matched_locations: item.matched_locations || [],
+            is_central_policy: Boolean(item.is_central_policy),
+            thread_id: item.thread_id || "",
+            thread_title: item.thread_title || "",
+            related_sources: item.related_sources || []
+          }));
+          document.getElementById("header-subtitle").textContent = `Đã nạp ${state.articles.length} tin từ ${file.name}`;
+          switchTab("feed");
+          showToast(`Đã nạp thành công ${state.articles.length} tin`);
+        } catch (err) {
+          showToast("Lỗi đọc file JSON");
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = "";
+    });
+
+
+    async function autoLoadLiveJson() {
+      try {
+        const resp = await fetch("./khanh_hoa_alerts.json", { cache: "no-store" });
+        if (!resp.ok) return;
+        const parsed = await resp.json();
+        const items = Array.isArray(parsed) ? parsed : parsed.items;
+        if (!Array.isArray(items) || !items.length) return;
+        state.articles = items.map((item, idx) => ({
+          id: item.url || `live-${idx}`,
+          title: item.title || "Chưa có tiêu đề",
+          summary: item.summary || "",
+          url: item.url || "#",
+          published: item.published || "",
+          published_iso: item.published_iso || "",
+          source_name: item.source_name || "Nguồn RSS",
+          tier: item.tier || "local",
+          total_score: Number(item.total_score || 50),
+          effective_score: typeof item.effective_score === "number" ? item.effective_score : undefined,
+          alert_level: item.alert_level || "THEO DÕI",
+          primary_topic: item.primary_topic || "Việc làm, Chính sách & Người có công",
+          matched_topics: item.matched_topics || [],
+          matched_keywords: item.matched_keywords || [],
+          matched_locations: item.matched_locations || [],
+          is_central_policy: Boolean(item.is_central_policy),
+          thread_id: item.thread_id || "",
+          thread_title: item.thread_title || "",
+          related_sources: item.related_sources || []
+        }));
+        const updatedLabel = parsed.generated_at
+          ? new Date(parsed.generated_at).toLocaleString("vi-VN")
+          : "mới nhất";
+        document.getElementById("header-subtitle").textContent = `Cập nhật tự động · ${updatedLabel}`;
+        renderAll();
+      } catch (e) {
+        // Giữ nguyên dữ liệu mẫu nếu chạy ngoại tuyến hoặc chưa có khanh_hoa_alerts.json
+      }
+    }
+
+    loadPersistedState();
+    renderAll();
+    autoLoadLiveJson();
+  </script>
+</body>
+</html>
