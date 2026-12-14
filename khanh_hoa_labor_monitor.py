@@ -1,3 +1,4 @@
+```python
 #!/usr/bin/env python3
 """
 Hệ thống thu thập, lọc từ khóa 3 lớp, chấm điểm Time-Decay và gom chuỗi diễn biến
@@ -45,6 +46,7 @@ class FeedSource:
     url: str
     tier: str          # "central" | "local" | "national_press"
     trust_score: int   # +15 cho cơ quan nhà nước, +10 cho báo chí chính thống
+    native_kh: bool = False  # True nếu là nguồn báo/cổng tin chính thức của tỉnh Khánh Hòa
 
 
 RSS_SOURCES: list[FeedSource] = [
@@ -87,18 +89,45 @@ RSS_SOURCES: list[FeedSource] = [
         url="https://baokhanhhoa.vn/rss/xa-hoi.rss",
         tier="local",
         trust_score=10,
+        native_kh=True,
     ),
     FeedSource(
         name="Báo Khánh Hòa - Kinh tế",
         url="https://baokhanhhoa.vn/rss/kinh-te.rss",
         tier="local",
         trust_score=10,
+        native_kh=True,
     ),
     FeedSource(
         name="Báo Khánh Hòa - Pháp luật",
         url="https://baokhanhhoa.vn/rss/phap-luat.rss",
         tier="local",
         trust_score=10,
+        native_kh=True,
+    ),
+    FeedSource(
+        name="Báo Khánh Hòa - Lao động & Công đoàn",
+        url="https://baokhanhhoa.vn/rss/xa-hoi/lao-dong-cong-doan.rss",
+        tier="local",
+        trust_score=12,
+        native_kh=True,
+    ),
+    FeedSource(
+        name="Công báo & Cổng TTĐT tỉnh Khánh Hòa",
+        url=build_google_news_rss(
+            '(site:congbaokhanhhoa.gov.vn OR site:khanhhoa.gov.vn) ("lao động" OR "việc làm" OR "vị trí việc làm" OR "tiền lương" OR "người có công" OR "bảo hiểm" OR "tiêu chí")'
+        ),
+        tier="local",
+        trust_score=15,
+        native_kh=True,
+    ),
+    FeedSource(
+        name="Văn bản QPPL tỉnh Khánh Hòa (Lao động - Vị trí việc làm)",
+        url=build_google_news_rss(
+            '"Khánh Hòa" ("QĐ-UBND" OR "NQ-HĐND") ("lao động" OR "tiền lương" OR "vị trí việc làm" OR "người có công" OR "tiêu chí")'
+        ),
+        tier="local",
+        trust_score=15,
     ),
     FeedSource(
         name="Cơ quan chuyên môn Khánh Hòa (Sở Nội vụ, BHXH, LĐLĐ)",
@@ -241,6 +270,20 @@ TOPIC_GROUPS: dict[str, dict[str, object]] = {
             "thỏa ước lao động",
             "hợp đồng lao động",
             "sở nội vụ",
+            "người lao động",
+            "người lao động lớn tuổi",
+            "lao động lớn tuổi",
+            "lao động cao tuổi",
+            "già hóa dân số",
+            "doanh nghiệp thân thiện",
+            "vị trí việc làm",
+            "phân cấp thẩm quyền",
+            "biên chế",
+            "viên chức",
+            "công chức",
+            "trung tâm dịch vụ việc làm",
+            "phiên giao dịch việc làm",
+            "công đoàn",
         ),
     },
 }
@@ -303,6 +346,7 @@ class RawArticle:
     source_name: str
     tier: str
     trust_score: int
+    native_kh: bool = False
 
 
 @dataclass
@@ -386,7 +430,7 @@ def score_article(article: RawArticle, now_dt: datetime | None = None) -> Scored
         and bool(find_matches(body_norm, CENTRAL_POLICY_KEYWORDS))
     )
 
-    if not matched_locations and not is_central_policy:
+    if not matched_locations and not is_central_policy and not article.native_kh:
         return None
 
     if (
@@ -518,6 +562,7 @@ def parse_rss_xml(xml_bytes: bytes, source: FeedSource) -> list[RawArticle]:
                     source_name=source.name,
                     tier=source.tier,
                     trust_score=source.trust_score,
+                    native_kh=source.native_kh,
                 )
             )
     return items
@@ -682,3 +727,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+```
