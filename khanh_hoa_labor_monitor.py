@@ -1,4 +1,3 @@
-```python
 #!/usr/bin/env python3
 """
 Hệ thống thu thập, lọc từ khóa 3 lớp, chấm điểm Time-Decay và gom chuỗi diễn biến
@@ -727,4 +726,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-```
