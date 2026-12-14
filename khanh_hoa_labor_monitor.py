@@ -389,6 +389,13 @@ def parse_pub_datetime(pub_str: str, fallback_now: datetime) -> datetime:
         return dt.astimezone(VN_TZ)
     except Exception:
         pass
+    try:
+        dt = datetime.fromisoformat(pub_str.strip().replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=VN_TZ)
+        return dt.astimezone(VN_TZ)
+    except Exception:
+        pass
     for fmt in ("%d/%m/%Y", "%Y-%m-%d"):
         try:
             return datetime.strptime(pub_str.strip(), fmt).replace(tzinfo=VN_TZ)
@@ -465,18 +472,18 @@ def score_article(article: RawArticle, now_dt: datetime | None = None) -> Scored
     urgency_score = 15 if find_matches(body_norm, URGENCY_KEYWORDS) else 0
     total_score = min(100, best_topic_weight + position_score + article.trust_score + urgency_score)
 
-    if total_score >= 75:
-        alert_level = "KHẨN CẤP"
-    elif total_score >= 45:
-        alert_level = "THEO DÕI"
-    else:
-        alert_level = "THƯỜNG KỲ"
-
     pub_dt = parse_pub_datetime(article.published, ref_now)
     age_days = max(0.0, (ref_now - pub_dt).total_seconds() / 86400.0)
     # Giữ nguyên điểm trong 72 giờ đầu; sau đó giảm 4 điểm/ngày để tin mới không bị đẩy xuống đáy
     decay = 0 if age_days <= 3.0 else int((age_days - 3.0) * 4)
     effective_score = max(0, total_score - decay)
+
+    if effective_score >= 75:
+        alert_level = "KHẨN CẤP"
+    elif effective_score >= 45:
+        alert_level = "THEO DÕI"
+    else:
+        alert_level = "THƯỜNG KỲ"
 
     thread_id, thread_title = detect_thread(body_norm)
 
@@ -596,22 +603,47 @@ def load_existing_urls(json_path: str) -> set[str]:
         return set()
 
 
+def filter_telegram_candidates(
+    items: list[ScoredArticle],
+    seen_urls: set[str],
+    now_dt: datetime | None = None,
+    max_age_hours: int = 72,
+) -> list[ScoredArticle]:
+    ref_now = now_dt or datetime.now(VN_TZ)
+    candidates: list[ScoredArticle] = []
+    for x in items:
+        if x.url in seen_urls:
+            continue
+        if x.effective_score < 55:
+            continue
+        try:
+            pub_dt = datetime.fromisoformat(x.published_iso)
+            if pub_dt.tzinfo is None:
+                pub_dt = pub_dt.replace(tzinfo=VN_TZ)
+        except Exception:
+            continue
+        age_hours = (ref_now - pub_dt).total_seconds() / 3600.0
+        if -6.0 <= age_hours <= float(max_age_hours):
+            candidates.append(x)
+    candidates.sort(key=lambda x: (x.published_iso, x.effective_score), reverse=True)
+    return candidates
+
+
 def send_telegram_alerts(items: list[ScoredArticle], seen_urls: set[str]) -> int:
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
         return 0
 
-    urgent_new = [
-        x for x in items
-        if x.alert_level == "KHẨN CẤP" and x.url not in seen_urls
-    ]
+    max_age_hours = int(os.environ.get("TELEGRAM_MAX_AGE_HOURS", "72"))
+    recent_new = filter_telegram_candidates(items, seen_urls, max_age_hours=max_age_hours)
     sent = 0
     api_url = f"https://api.telegram.org/bot{token}/sendMessage"
-    for item in urgent_new[:5]:
+    for item in recent_new[:5]:
         locs = ", ".join(item.matched_locations) or "Khánh Hòa"
+        badge = "🚨 *CẢNH BÁO KHẨN" if item.alert_level == "KHẨN CẤP" else "📰 *TIN MỚI ĐÁNG CHÚ Ý"
         text = (
-            f"🚨 *CẢNH BÁO KHẨN ({item.total_score}đ)*\n"
+            f"{badge} ({item.effective_score}đ)*\n"
             f"*{item.title}*\n"
             f"• Chuyên đề: {item.primary_topic}\n"
             f"• Địa bàn: {locs}\n"
