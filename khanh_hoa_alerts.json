@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T07:35:54.421279+07:00",
+  "generated_at": "2026-12-14T07:42:43.814710+07:00",
   "total_raw": 707,
-  "total_alerts": 213,
+  "total_alerts": 212,
   "items": [
     {
       "title": "Lan tỏa giá trị văn hóa trong công nhân, người lao động - Tổng Liên Đoàn Lao Động Việt Nam",
@@ -753,7 +753,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 43,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -778,7 +778,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 40,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -801,7 +801,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 35,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -824,7 +824,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 32,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -855,7 +855,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 30,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -880,7 +880,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 29,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -911,7 +911,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 23,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -942,7 +942,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 21,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -965,7 +965,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 21,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -988,7 +988,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 20,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1012,7 +1012,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 20,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1035,7 +1035,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 20,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1058,7 +1058,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 17,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -1083,7 +1083,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 13,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1108,7 +1108,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 13,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1131,7 +1131,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 13,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1165,7 +1165,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 13,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1190,7 +1190,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 12,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1215,7 +1215,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 11,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1241,7 +1241,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 9,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1264,7 +1264,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 7,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -1289,7 +1289,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 5,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1312,7 +1312,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 4,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1336,7 +1336,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 1,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1359,7 +1359,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1387,7 +1387,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1413,7 +1413,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1436,7 +1436,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1461,7 +1461,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1487,7 +1487,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1510,7 +1510,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1536,7 +1536,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1561,7 +1561,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1584,7 +1584,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1610,7 +1610,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1633,7 +1633,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1658,7 +1658,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1683,7 +1683,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1708,7 +1708,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -1746,7 +1746,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1772,7 +1772,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1797,7 +1797,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1822,7 +1822,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -1849,7 +1849,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1884,7 +1884,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1908,7 +1908,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -1933,7 +1933,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1962,7 +1962,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -1990,7 +1990,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2013,7 +2013,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2036,7 +2036,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -2061,7 +2061,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2100,7 +2100,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2125,7 +2125,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -2150,7 +2150,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2175,7 +2175,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2200,7 +2200,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2228,7 +2228,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2257,7 +2257,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2280,7 +2280,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -2317,7 +2317,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2340,7 +2340,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2363,7 +2363,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2388,7 +2388,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -2415,7 +2415,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -2445,7 +2445,7 @@
       "tier": "national_press",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -2470,7 +2470,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2496,7 +2496,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2527,7 +2527,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2553,7 +2553,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2579,7 +2579,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2609,7 +2609,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2634,7 +2634,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2659,7 +2659,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2689,7 +2689,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -2716,7 +2716,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -2741,7 +2741,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2766,7 +2766,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2791,7 +2791,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2816,7 +2816,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2840,7 +2840,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2865,7 +2865,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2890,7 +2890,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2915,7 +2915,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2929,7 +2929,12 @@
       "is_central_policy": false,
       "thread_id": "thread-nguoi-co-cong",
       "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
-      "related_sources": []
+      "related_sources": [
+        {
+          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdXZJcE5yN0Y2S0k2XzBBQWxmdXBlR2tQaVhYNmRzS3loem5NeTJXbmdsXzhiZ1JZUGVCQUJaVXd4RjVWNGxBY0NQYk0zVGxqQzM5S05ab204X2xrOXQ0ZXVVRmJwS0N0RkJHY1ZsSXQ5T3daeThBeVVYRERiVTdyMm95TU1CRUR1X3JLeUFNR25JTzZlRzNRR3B0STlpQVYtelBaREJmeFFOSm9oalUySFpRX2JNOXV2LWc?oc=5"
+        }
+      ]
     },
     {
       "title": "Tuyên truyền chính sách bảo hiểm thất nghiệp cho 88 đơn vị, doanh nghiệp khu vực phía nam Khánh Hòa - Báo Khánh Hòa",
@@ -2940,7 +2945,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -2965,7 +2970,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -2990,7 +2995,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3015,7 +3020,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -3048,7 +3053,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3082,7 +3087,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3109,7 +3114,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3135,7 +3140,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3177,7 +3182,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3208,7 +3213,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -3235,7 +3240,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3260,7 +3265,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3285,7 +3290,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3308,7 +3313,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3334,7 +3339,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3358,7 +3363,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -3381,7 +3386,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3421,7 +3426,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3452,7 +3457,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3478,7 +3483,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ",
@@ -3506,7 +3511,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3531,7 +3536,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3556,7 +3561,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3582,7 +3587,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3612,7 +3617,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3642,7 +3647,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -3667,7 +3672,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3693,7 +3698,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3718,7 +3723,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3743,7 +3748,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -3760,38 +3765,6 @@
       "related_sources": []
     },
     {
-      "title": "Công đoàn Khoa học và Công nghệ Việt Nam - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjFxM0N1a2dsM2g0S2J0TUVrVzN0SG45b1p1cHFyMnQxVl9wMUl4cmJ3OFFmMjNKZ0JmalBEMlZqSlBmZmliY2pZRUQ1cjQxcU0tMkQyTFdGTkNuQkVSelc4emhyN0U0bzBOT3RyejhFblhaNjJDTE5yZnpBVkx2SE5MLVl5QTRfaGFXUEtDUnJOUjdRNVpPSA?oc=5",
-      "published": "24/02/2026",
-      "published_iso": "2026-02-24T15:00:00+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 0,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "công đoàn"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWE1QVkxRVJNSkZ2Vkh2OS1Pb0tBVW9jaUZycnIwYWU2Sl9GUTJUVzd2SUlxcDN6WFlRVlhPZkpZRDNtNFZjdEtoRzRFdjh6VXVaQXFyVlI0MnVvb3ItN1lpMVJNLUtLMlJxVFQwT1p3clhHODktWHNhdGIwVlhqMGQ4QUN1TTNuREhYUVpnMGNjM1pTWDZ5UVFpYVNuZw?oc=5"
-        },
-        {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2FiT1RCNGlyY3B2VXpfVmlCX083eno0MkM1VTlYRnhwUk9rY1VwSDFsTjJrMU44b1J5ejhScmw4UTAtbkh6cnpFbW9JZGRVelU4dTlCZ0VmbW45ODh0aTNPYWFUU1VkSzJrNHA3U24wQnNfeEo3U0ZCZnlvdExBQlVmbGNiNjluX2ltVXplWWJMbFhxOGYyQ2Ezaw?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Phó Chủ tịch Quốc hội Nguyễn Khắc Định thăm, tặng quà Tết cho người có công, lão thành cách mạng tại Khánh Hòa - Báo Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUnZTVmtnaUV4enFnb1FXYTYyYkpXMnV2eDVTRHgxd0J0OXRKdlpSbTR5U1JLOGhnTURNRE1vNFVKS2Y0YVRNblY2V3h2SGhNdGhKSmthRW9JVWRWN2xiZy1OeGpiNUJQWFhTUGVVYVJ5S2VDSDhycnRsUko1RUhJNUxLUnZnenl1bTNaTTE3RjR1VUdFeWd2dWJ1dGUzcUVJYlp5WjRrRWlUOUJRM2V2VGplZEZDNkY5cDEtdzdUemVNbm1XaU5qQ3NzZk0yYVBoeUxtUWx1SjN4eUFGa1IycXJwOWdWZndVMDFHTzBn?oc=5",
       "published": "05/02/2026",
@@ -3800,7 +3773,7 @@
       "tier": "national_press",
       "total_score": 50,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3817,31 +3790,6 @@
       "related_sources": []
     },
     {
-      "title": "Người dân Khánh Hòa đánh giá tích cực chất lượng phục vụ của BHXH - Tạp chí Kinh tế - Tài chính Online",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYV9kVE1uSFJYbV84cFQ1Y2R0SWpDREpWRWNfX2xqOXhHVE1wYVgyLURRQWl2LXVESWRjdzNkM1NBampyMGlSVWp0Zi1GMHM5d2MyQVUzemNjc2V3RkRKbjIyV2lMd0ZjVUZDSWxGMjAzdjFSNk9EMXBlVXVEeW1ydlJpdHJJUlNpSXMyOVBFdTc5YmxrRnlqRG1SemxNdW1KZi1nc3g5bzZkOHktdHRmWDQ5T0tIV0k?oc=5",
-      "published": "29/01/2026",
-      "published_iso": "2026-01-29T15:00:00+07:00",
-      "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-      "tier": "national_press",
-      "total_score": 60,
-      "effective_score": 0,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Bảo hiểm & Chế độ",
-      "matched_topics": [
-        "Bảo hiểm & Chế độ"
-      ],
-      "matched_keywords": [
-        "bhxh"
-      ],
-      "matched_locations": [
-        "khánh hòa"
-      ],
-      "is_central_policy": false,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
       "title": "Khánh Hòa: Nhiều doanh nghiệp nợ bảo hiểm xã hội kéo dài với số tiền lớn - baodautu",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOWhrZW1wTjg0ODNONUdhQ3YxZ3llSEVLdmJZMzNTOTlBX2IxUW1fdjNmV2MwVVZRaEpwR1RtM2VqNHNISzRPdlhCOHpYaWVpLTFXSVJGcGktcU5QRnFuN1JaaVFRdHBoV3ZVcFE1RXNKcUxYSEo1Q0FBSDhBS2NUUVdaWEZTZHlmeW5oU3ozckZUWTdUMGRvZnI2dGNhR0U1UHpnNmtXdw?oc=5",
       "published": "27/01/2026",
@@ -3850,7 +3798,7 @@
       "tier": "national_press",
       "total_score": 75,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3876,7 +3824,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3901,7 +3849,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -3918,6 +3866,34 @@
       "related_sources": []
     },
     {
+      "title": "Công đoàn Nông nghiệp và Môi trường Việt Nam - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQWE1QVkxRVJNSkZ2Vkh2OS1Pb0tBVW9jaUZycnIwYWU2Sl9GUTJUVzd2SUlxcDN6WFlRVlhPZkpZRDNtNFZjdEtoRzRFdjh6VXVaQXFyVlI0MnVvb3ItN1lpMVJNLUtLMlJxVFQwT1p3clhHODktWHNhdGIwVlhqMGQ4QUN1TTNuREhYUVpnMGNjM1pTWDZ5UVFpYVNuZw?oc=5",
+      "published": "16/01/2026",
+      "published_iso": "2026-01-16T15:00:00+07:00",
+      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 0,
+      "alert_level": "THƯỜNG KỲ",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "công đoàn"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": [
+        {
+          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV2FiT1RCNGlyY3B2VXpfVmlCX083eno0MkM1VTlYRnhwUk9rY1VwSDFsTjJrMU44b1J5ejhScmw4UTAtbkh6cnpFbW9JZGRVelU4dTlCZ0VmbW45ODh0aTNPYWFUU1VkSzJrNHA3U24wQnNfeEo3U0ZCZnlvdExBQlVmbGNiNjluX2ltVXplWWJMbFhxOGYyQ2Ezaw?oc=5"
+        }
+      ]
+    },
+    {
       "title": "Thông tư số 28/2021/TT-BLĐTBXH quy định chi tiết và hướng dẫn thi hành một số điều của Luật An toàn, vệ sinh lao động về chế độ đối với người lao động bị tai nạn lao động, bệnh nghề nghiệp. - Cổng thông tin Chính phủ",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMV9TN2t5MU9KQmJYenZMTDFLWl9lTk8zUlZCMWtxZ3I4YVR4UHpsZFp1V1ZVSTNMSEhnMUx3Q0dMd0FRVzdwNlh4YjhsaDBOU3l3XzIwX2lvaG95dFlHU0E0aWFEM1IzTUJFTmd1WE5MSXJEMC1PeldBOUNXc2ZONTFn?oc=5",
       "published": "13/01/2026",
@@ -3926,7 +3902,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -3952,7 +3928,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -3978,7 +3954,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4001,7 +3977,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4024,7 +4000,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -4050,7 +4026,7 @@
       "tier": "central",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -4075,7 +4051,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -4098,7 +4074,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4124,7 +4100,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4149,7 +4125,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4174,7 +4150,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -4199,7 +4175,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4227,7 +4203,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4254,7 +4230,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -4279,7 +4255,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4309,7 +4285,7 @@
       "tier": "central",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4332,7 +4308,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4364,7 +4340,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4391,7 +4367,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4417,7 +4393,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4445,7 +4421,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4470,7 +4446,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4504,7 +4480,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4531,7 +4507,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -4563,7 +4539,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4592,7 +4568,7 @@
       "tier": "national_press",
       "total_score": 95,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4619,7 +4595,7 @@
       "tier": "national_press",
       "total_score": 95,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -4644,7 +4620,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -4671,7 +4647,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4697,7 +4673,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4724,7 +4700,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -4754,7 +4730,7 @@
       "tier": "central",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -4777,7 +4753,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -4807,7 +4783,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4832,7 +4808,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4862,7 +4838,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4888,7 +4864,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4914,7 +4890,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -4939,7 +4915,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -4964,7 +4940,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -4995,7 +4971,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5020,7 +4996,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5045,7 +5021,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5070,7 +5046,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -5096,7 +5072,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5121,7 +5097,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5148,7 +5124,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5173,7 +5149,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5199,7 +5175,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động",
@@ -5226,7 +5202,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù"
@@ -5251,7 +5227,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5276,7 +5252,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5301,7 +5277,7 @@
       "tier": "national_press",
       "total_score": 60,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -5327,7 +5303,7 @@
       "tier": "local",
       "total_score": 70,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
         "An toàn & Lao động đặc thù",
@@ -5354,7 +5330,7 @@
       "tier": "national_press",
       "total_score": 75,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -5381,7 +5357,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -5406,7 +5382,7 @@
       "tier": "national_press",
       "total_score": 95,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5436,7 +5412,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5461,7 +5437,7 @@
       "tier": "local",
       "total_score": 65,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
         "Bảo hiểm & Chế độ"
@@ -5486,7 +5462,7 @@
       "tier": "local",
       "total_score": 55,
       "effective_score": 0,
-      "alert_level": "THEO DÕI",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
@@ -5511,7 +5487,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5536,7 +5512,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5561,7 +5537,7 @@
       "tier": "national_press",
       "total_score": 80,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
@@ -5587,7 +5563,7 @@
       "tier": "national_press",
       "total_score": 95,
       "effective_score": 0,
-      "alert_level": "KHẨN CẤP",
+      "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Điểm nóng quan hệ lao động",
       "matched_topics": [
         "Điểm nóng quan hệ lao động"
