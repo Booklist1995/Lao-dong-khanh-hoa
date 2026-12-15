@@ -34,8 +34,9 @@ VN_TZ = timezone(timedelta(hours=7))
 # 1. CẤU HÌNH NGUỒN TIN 2 TẦNG (TRUNG ƯƠNG + KHÁNH HÒA + CƠ QUAN CHỦ QUẢN)
 # ==============================================================================
 
-def build_google_news_rss(query: str) -> str:
-    encoded = urllib.parse.quote(query)
+def build_google_news_rss(query: str, when_days: int = 14) -> str:
+    q = query if "when:" in query else f"{query} when:{when_days}d"
+    encoded = urllib.parse.quote(q)
     return f"https://news.google.com/rss/search?q={encoded}&hl=vi&gl=VN&ceid=VN:vi"
 
 
@@ -322,6 +323,9 @@ NEGATIVE_PROVINCES_OR_COUNTRIES: tuple[str, ...] = (
 )
 
 NEGATIVE_CONTEXT: tuple[str, ...] = (
+    "kết quả tìm kiếm theo tag",
+    "tìm kiếm theo tag",
+    "kết quả tìm kiếm",
     "bảo hiểm xe máy",
     "bảo hiểm ô tô",
     "bảo hiểm nhân thọ",
@@ -474,6 +478,8 @@ def score_article(article: RawArticle, now_dt: datetime | None = None) -> Scored
 
     pub_dt = parse_pub_datetime(article.published, ref_now)
     age_days = max(0.0, (ref_now - pub_dt).total_seconds() / 86400.0)
+    if age_days > 45.0:
+        return None
     # Giữ nguyên điểm trong 72 giờ đầu; sau đó giảm 4 điểm/ngày để tin mới không bị đẩy xuống đáy
     decay = 0 if age_days <= 3.0 else int((age_days - 3.0) * 4)
     effective_score = max(0, total_score - decay)
