@@ -314,12 +314,67 @@ NEGATIVE_PROVINCES_OR_COUNTRIES: tuple[str, ...] = (
     "tại mỹ",
     "tại đức",
     "tại anh",
+    "tại nhật bản",
+    "tại trung quốc",
+    "đà nẵng",
+    "hà nội",
+    "tp.hcm",
+    "tp. hồ chí minh",
+    "thành phố hồ chí minh",
+    "hồ chí minh",
+    "cần thơ",
+    "hải phòng",
+    "huế",
+    "thừa thiên huế",
     "bình dương",
     "đồng nai",
-    "tp.hcm",
     "long an",
+    "tây ninh",
+    "bà rịa",
+    "vũng tàu",
     "bắc ninh",
-    "hải phòng",
+    "bắc giang",
+    "thái nguyên",
+    "hải dương",
+    "hưng yên",
+    "vĩnh phúc",
+    "quảng ninh",
+    "nghệ an",
+    "thanh hóa",
+    "hà tĩnh",
+    "quảng bình",
+    "quảng trị",
+    "quảng nam",
+    "quảng ngãi",
+    "bình định",
+    "phú yên",
+    "bình thuận",
+    "lâm đồng",
+    "đắk lắk",
+    "đắk nông",
+    "gia lai",
+    "kon tum",
+    "tiền giang",
+    "bến tre",
+    "vĩnh long",
+    "an giang",
+    "đồng tháp",
+    "kiên giang",
+    "cà mau",
+    "sóc trăng",
+    "bạc liêu",
+    "trà vinh",
+    "hậu giang",
+    "sơn la",
+    "lào cai",
+    "lạng sơn",
+    "tuyên quang",
+    "phú thọ",
+    "nam định",
+    "thái bình",
+    "ninh bình",
+    "hà nam",
+    "bình phước",
 )
 
 NEGATIVE_CONTEXT: tuple[str, ...] = (
@@ -443,10 +498,13 @@ def score_article(article: RawArticle, now_dt: datetime | None = None) -> Scored
     if not matched_locations and not is_central_policy and not article.native_kh:
         return None
 
+    title_has_kh = bool(find_matches(title_norm, LOCATION_KEYWORDS))
+    if find_matches(title_norm, NEGATIVE_PROVINCES_OR_COUNTRIES) and not title_has_kh:
+        return None
     if (
         not is_central_policy
         and find_matches(body_norm, NEGATIVE_PROVINCES_OR_COUNTRIES)
-        and not find_matches(title_norm, LOCATION_KEYWORDS)
+        and not title_has_kh
     ):
         return None
 
@@ -646,7 +704,7 @@ def send_telegram_alerts(items: list[ScoredArticle], seen_urls: set[str]) -> int
     sent = 0
     api_url = f"https://api.telegram.org/bot{token}/sendMessage"
     for item in recent_new[:5]:
-        locs = ", ".join(item.matched_locations) or "Khánh Hòa"
+        locs = ", ".join(item.matched_locations) or ("Trung ương (áp dụng chung)" if item.tier == "central" else "Chưa rõ địa bàn")
         badge = "🚨 *CẢNH BÁO KHẨN" if item.alert_level == "KHẨN CẤP" else "📰 *TIN MỚI ĐÁNG CHÚ Ý"
         text = (
             f"{badge} ({item.effective_score}đ)*\n"
