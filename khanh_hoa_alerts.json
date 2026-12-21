@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T15:42:28.416087+07:00",
-  "total_raw": 535,
-  "total_alerts": 66,
+  "generated_at": "2026-12-22T01:49:03.258262+07:00",
+  "total_raw": 513,
+  "total_alerts": 67,
   "items": [
     {
       "title": "Văn bản hợp nhất số 14725/2026/VBHN-NĐ-BNV của Bộ Nội vụ: Quy định về bảo hiểm tai nạn lao động theo hình thức tự nguyện đối với người lao động làm việc không theo hợp đồng lao động - Cổng Thông tin điện tử Chính phủ",
@@ -35,11 +35,68 @@
       ]
     },
     {
-      "title": "BHXH cơ sở ở TPHCM tăng cường phối hợp Viện kiểm sát xử lý doanh nghiệp chậm đóng bảo hiểm - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRmh6Zy1EV29ka3VkTGVoZmtDdnpHYlhuQm5ESkhpRmZaVzYtSlVOd2dGWjEtTUEtYlZ2cFhvUDJaQW1Dc1RrZWdDOFpfWG45WUNKSks2YTRLRWVQaTF3VWxYNlhIWnhQRmV1aUxILTVrdTNWU1NEOG92UWw3aGo4ZlZZYWdlNWZJY1ViajNvaVhfaFlOV0VoUndrRnhlUmtrQkJid2ZUQTJOOWVac0FtRndhYlE3VURJZlhaNExmYWtpY0JmRTJSdG04bkNWQWR6Y0N3VXZYVmhxRzJh?oc=5",
+      "title": "Văn bản hợp nhất số 141/2026/VBHN-TT-BCT của Bộ Công thương: Quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương - Cổng Thông tin điện tử Chính phủ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50TjFhSGZ0YUVCTXJxbHpHdnFvc01HaEZ5OHo2M19SZHpCcGlmVTRXa1Y3NmhsUG9IWTZXeEZKRm5JS2JkWS1KcVNqMUdnQ0VlY0ZrZ1hvZ3k0aEFxTG5XQk5sMFRvQjVCSnpJ?oc=5",
+      "published": "19/12/2026",
+      "published_iso": "2026-12-19T20:54:00+07:00",
+      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+      "tier": "central",
+      "total_score": 70,
+      "effective_score": 70,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "An toàn & Lao động đặc thù",
+      "matched_topics": [
+        "An toàn & Lao động đặc thù"
+      ],
+      "matched_keywords": [
+        "an toàn lao động"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": [
+        {
+          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kUFdKeWFEeE13eFJpRDM3RGdDWVhnUGFrMExhLWRrY3h4a3pkNnAzbWJHczM5cEh5TXZzTVY4eVBOWEdseWM0a0ZDa2t1OEVOMmwyUmdVbE5vZER5dDlvR1Zfdw?oc=5"
+        },
+        {
+          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SRXNNV1htUHY5VlNNcFJiUGt0RjV2MmtXSGplbmM3bHUzeWhxUmY5cWFTQWR0Z3pJWGdVdE9uekJSYmZkRzExM3lOVmMwb3VMRExZbkZOb0VCZw?oc=5"
+        }
+      ]
+    },
+    {
+      "title": "/ Những quy định về quản lý lao động nước ngoài làm việc tại Việt Nam - Công An Tỉnh Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZThYMmZ3Z3dCQ1RodlVkakZHQ253a1Bkam4tckpUOFBDbUR3UDZ1RjdEdGo3eDRyYzVkSjg0b1czOHJ2WDRPY05IQ0hXend0c0o3N0NaRm0zNzZfZEs5VUp0M1FjUS1lUU5DZ3kxeFFBaFJPVXpWU1BBNFpjWDdqUjNDUGdWOHlvalNGbm1NY0dwcjg0VU1VTENVZGR1WnBoNGVF?oc=5",
+      "published": "19/12/2026",
+      "published_iso": "2026-12-19T15:00:00+07:00",
+      "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
+      "tier": "local",
+      "total_score": 70,
+      "effective_score": 70,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "An toàn & Lao động đặc thù",
+      "matched_topics": [
+        "An toàn & Lao động đặc thù"
+      ],
+      "matched_keywords": [
+        "lao động nước ngoài"
+      ],
+      "matched_locations": [
+        "khánh hòa"
+      ],
+      "is_central_policy": false,
+      "thread_id": "thread-atvslđ",
+      "thread_title": "Chuỗi tin: An toàn lao động & Lao động nước ngoài",
+      "related_sources": []
+    },
+    {
+      "title": "Thủ tướng yêu cầu khẩn trương hoàn thiện các đề án về tiền lương, bảo hiểm xã hội - VnEconomy",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUDZnV3YybzR3RmFMUHV5dDFhUWU0ZUp5YmZpN3gwNnA1d2tpWmhWN2xYd3RXanNZY000UzJtTTU1SHl4VmZ6SFVlZ0I1OGZRSWt6bnpLZEdISzNlVGgzNG4xdU5Ia1k5TWNuTDJWa1lyaWFzd01fS2JxcTZnVE9JODNzWGRTMWROcG1Seno1dHNHNDcyVXVmMENfa2x3ZXpndENRelg0dUQ?oc=5",
       "published": "21/12/2026",
-      "published_iso": "2026-12-21T14:54:53+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "published_iso": "2026-12-21T15:10:24+07:00",
+      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 65,
       "effective_score": 65,
@@ -49,13 +106,12 @@
         "Bảo hiểm & Chế độ"
       ],
       "matched_keywords": [
-        "bhxh",
-        "chậm đóng bảo hiểm"
+        "bảo hiểm xã hội"
       ],
       "matched_locations": [],
       "is_central_policy": true,
-      "thread_id": "thread-no-bhxh",
-      "thread_title": "Chuỗi tin: Xử lý nợ & trốn đóng BHXH Khánh Hòa",
+      "thread_id": "",
+      "thread_title": "",
       "related_sources": []
     },
     {
@@ -105,23 +161,21 @@
       "related_sources": []
     },
     {
-      "title": "Trường hợp cơ quan bảo hiểm xã hội, doanh nghiệp phải bồi thường cho người lao động - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV1NMelFaVld2My1yWkszXzBFbXk2cXNtZVRNNHJEQ2FScHNmc25MNlBmWWVXamNSMU1Ka3RfUlZPSExET0oyUzVCTHc2SVdYZDZoUkFWMkxmUzY5bzlDMjhleWRLU0dtS3ZiSDQ0cW4wS2hpMDl2QUh0dkRWbEhNazdyczFKbVJPdmM2aFlTYV80WUJDZWJpcTVLMmpKLXBJUjJmdm8wWFRNVkRpN2ZkaE9NamphU2pDZFFUcl9jcFp3M1lUdFE?oc=5",
+      "title": "Xây dựng Nghị quyết mới về tiền lương, đưa tỷ lệ tham gia bảo hiểm xã hội đạt 51% - Báo Tiền Phong",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVBRdlFMYW5KS3A4enFvUXZTd2tJbmI0dlZENG9TLTYxNy1wUmFmdnBjX09mN3VOODJRanBUcm5MTG16NUR3MHVCbHE5RTBlbXg0V05MQ2lxYnNuV2FZSjBxd1JpZ0NUeV9uYzIyZDd6RzMwZjBwRERQQUt3X2ZRZlJhRlJxZmVqUlNnN3BxaC1CcG90VEZjdlY3Zk9kQlRkdGs2N3RRN3ozQ3dZSzJMenU5M0J2WFU?oc=5",
       "published": "21/12/2026",
-      "published_iso": "2026-12-21T10:03:14+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "published_iso": "2026-12-21T09:22:00+07:00",
+      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 65,
       "effective_score": 65,
       "alert_level": "THEO DÕI",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
-        "Bảo hiểm & Chế độ",
-        "Việc làm, Chính sách & Người có công"
+        "Bảo hiểm & Chế độ"
       ],
       "matched_keywords": [
-        "bảo hiểm xã hội",
-        "người lao động"
+        "bảo hiểm xã hội"
       ],
       "matched_locations": [],
       "is_central_policy": true,
@@ -187,54 +241,6 @@
       ]
     },
     {
-      "title": "Bộ Nội vụ đề xuất giảm chi phí cho lao động đi làm việc ở nước ngoài - VnEconomy",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd18zelRvRVpsMHdJLVdtSFZTYTVCQnZSZnQ5elNpUG9xY2piLVhvV2JUV1hqOUpnX0ZaRVZKRUoyZHU1elIzN0I5bWM3SGt6cS10YW5ZNEZNX1ZBdm5ISm1iX1RTeHp6Y0ZuLWNPREVuVmhmQlZEaXAyTnZfc1paWng5ckFMQjFpTWRzc2lkQk9yWWRVR05pUg?oc=5",
-      "published": "16/12/2026",
-      "published_iso": "2026-12-16T11:22:55+07:00",
-      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
-      "tier": "central",
-      "total_score": 70,
-      "effective_score": 62,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "An toàn & Lao động đặc thù",
-      "matched_topics": [
-        "An toàn & Lao động đặc thù"
-      ],
-      "matched_keywords": [
-        "đi làm việc ở nước ngoài"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
-      "title": "Dự thảo Thông tư quy định chi tiết, hướng dẫn thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng - xaydungchinhsach.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU0hFZE5Gc3d2dHRGbndLcGthOTlVb0o3VHZuOXFIQWdFd2NmV1h0bjdiWVBiaFZiNXRFME9ESnowLUQwVlVyWEZQR2c0T0hqaWhCWlRsSDloTmZJX2VhMFBsODh4c01KV09NQndqOTRqRGhreGx4Ny1PWk9pSk02a2dTenY2Q1VDempyOENYUEg3VHRUSVBfUnVRampGNmlwOFVjRU02MDdwRUQ0VllkcENyTTJNQXFnNU9pd1QzTkRmNmFsWklmTWJoWjZMYjRkSmRTTmZVOGRROE1hN3V3V1c3Q29ocGZGaktxVmZFZ3VMem5pdGZ6c0doY2Y0RWJQMkllTDAxaDFVSWZUZnc?oc=5",
-      "published": "16/12/2026",
-      "published_iso": "2026-12-16T09:02:00+07:00",
-      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-      "tier": "central",
-      "total_score": 70,
-      "effective_score": 61,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "An toàn & Lao động đặc thù",
-      "matched_topics": [
-        "An toàn & Lao động đặc thù",
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "người lao động",
-        "đi làm việc ở nước ngoài"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
       "title": "Công khai doanh nghiệp chậm đóng, trốn đóng bảo hiểm ở Khánh Hòa - Laodong.vn",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObDUzQkNQekVIU1JOZU1nem5mc0VEWTRnVXFqYWdrUUJzeWlmejRCbkNpbGpWZGJ1ZTRReEY5RkFwbl84aFRTY1FVYlE0b29raFRta0QtbTNJN1dGNzlGenViQWlyQmR4NkhReEdqOXR1enFlZDdUeVFWTzMxVUVocVM0VVJLZVNuUXJxTWZyM3FBMktudnBjWVI3UEV2ZlhnTzZ5eXllNA?oc=5",
       "published": "19/12/2026",
@@ -260,32 +266,101 @@
       "related_sources": []
     },
     {
-      "title": "Luật số 53/2026/QH16 của Quốc hội: Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội - Cổng Thông tin điện tử Chính phủ",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YbDd6QnVEVmp0TlVCQk9GZjNUQ19uem5ZODdhajZsWDZlTjFnUGdnd3M5LUZIV296TWNGNVJDX0IzVUFMRkVLdk5DX2E5UGtwRkRMRl9QblMwdTZuLXNBMG05WnBITUNsZnpKQTdXWUNQV2ozMWdDYQ?oc=5",
+      "title": "Dự thảo Thông tư quy định chi tiết, hướng dẫn thi hành Luật Người lao động Việt Nam đi làm việc ở nước ngoài theo hợp đồng - xaydungchinhsach.chinhphu.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU0hFZE5Gc3d2dHRGbndLcGthOTlVb0o3VHZuOXFIQWdFd2NmV1h0bjdiWVBiaFZiNXRFME9ESnowLUQwVlVyWEZQR2c0T0hqaWhCWlRsSDloTmZJX2VhMFBsODh4c01KV09NQndqOTRqRGhreGx4Ny1PWk9pSk02a2dTenY2Q1VDempyOENYUEg3VHRUSVBfUnVRampGNmlwOFVjRU02MDdwRUQ0VllkcENyTTJNQXFnNU9pd1QzTkRmNmFsWklmTWJoWjZMYjRkSmRTTmZVOGRROE1hN3V3V1c3Q29ocGZGaktxVmZFZ3VMem5pdGZ6c0doY2Y0RWJQMkllTDAxaDFVSWZUZnc?oc=5",
       "published": "16/12/2026",
-      "published_iso": "2026-12-16T11:49:31+07:00",
+      "published_iso": "2026-12-16T09:02:00+07:00",
       "source_name": "Chính phủ - Chính sách Lao động & An sinh",
       "tier": "central",
-      "total_score": 65,
-      "effective_score": 57,
+      "total_score": 70,
+      "effective_score": 60,
       "alert_level": "THEO DÕI",
-      "primary_topic": "Bảo hiểm & Chế độ",
+      "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
-        "Bảo hiểm & Chế độ"
+        "An toàn & Lao động đặc thù",
+        "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "bảo hiểm xã hội"
+        "người lao động",
+        "đi làm việc ở nước ngoài"
       ],
       "matched_locations": [],
       "is_central_policy": true,
       "thread_id": "",
       "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbllXZ2paUjdXV3V2RUNqQnY0UGg1RXRtQ3lpRGgzTHg4NWxuZ2ZjMTRuN0dlR2JBNndhdUJzZ3pKVUc2YktkTkxxYTFhbTkzTGJuUFdUYzVjUUtMdVE2b2kyV3dsall0X0p4dk04dnVmLXdnUWJPM29VeTNZc3NQR2pR?oc=5"
-        }
-      ]
+      "related_sources": []
+    },
+    {
+      "title": "Dự thảo Nghị quyết về xử lý khó khăn, vướng mắc trong quản lý cán bộ, công chức, viên chức theo vị trí việc làm - xaydungchinhsach.chinhphu.vn",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3E5V19xakJQbFRqRVZtZ3R4NlNldmJwTGU5ZVViNnp1VnkwNlIwVWJpcTROZ3psSHdyZU9NS2J0ODl1YjdzRnpSU0hkWVdGUFduakNiVlN2RFZvdzUzQUNXQ3MwT2Nhc295MFJmeUxIRS0xV3A4SjZad0F2dy1mUUNHaXpjSlRtbGxuNWc5a3BhaXBjWTdOQTAzNDlEZEdLNHlFYVExSTFNUGVjd3paNTl4Z2YtN2c0cm9abWhEbnEyYVMwQjVhT2dlb1NiY3RXY25YbzZTcE9jdmtyOXNHVEtvY0lUWXJLelJzbzlxbkFYT21NUklZM052ZUI0R095b1ZoV3ln?oc=5",
+      "published": "21/12/2026",
+      "published_iso": "2026-12-21T21:35:41+07:00",
+      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 55,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "công chức",
+        "viên chức",
+        "việc làm",
+        "vị trí việc làm"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
+      "title": "Thông tư số 227/2026/TT-BQP hướng dẫn chế độ tiền thưởng trong Quân đội - xaydungchinhsach.chinhphu.vn",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTU1NnZzeUVmNko5RTlkVnRQd3lLc1gyMHlOaWlRNlRzSFRXUzZNX2pQc3p5VkhVeVVDTzFPNGsxU2dqcDlRSmZQS1Q5TEljcnBVRFNURDV1VUQzeW1MQ3NtaktvdDljR0E3WVpzQU54aEtoNkh1cTNJTlE0S2c0T0YzcjhpV3dRYXN0cmxLbDU3ME5hQlpycFdycUQzMnNiQkZqN2tPV1Z6SXE3a3BUa0VQNUI2SmR1SW1EV3AtTC1COGx5MFQyOUZDOA?oc=5",
+      "published": "21/12/2026",
+      "published_iso": "2026-12-21T21:09:19+07:00",
+      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 55,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "tiền thưởng"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "thread-luong-thuong-tet",
+      "thread_title": "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
+      "related_sources": []
+    },
+    {
+      "title": "Chỉ đạo mới của Thủ tướng liên quan đến các đề án về tiền lương, việc làm - CafeF",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0YwOFFyRnBpTDdPUUt4aTFsNlpERzJtVkRRenhSNmRYeUVrdG1PTUphLWJlMF85U3ZSZkc4OTc5Y2QydFNINGIxM2kxRmJ0azFnQng4OHE2ZkxfWXdhQ2wtUDFPcFExU1pxSnpidjhoNVVRZFVHMG1KbWlYNjdINk5Rd1hER0JYQnRVamJ0SzhrQ2dUR3hMcmlJOEkxTlhENzN2RzB2X2c0ZFRuY3puYkFB?oc=5",
+      "published": "21/12/2026",
+      "published_iso": "2026-12-21T16:55:00+07:00",
+      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 55,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "việc làm"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
     },
     {
       "title": "Thủ tướng: Khẩn trương hoàn thiện tổ chức bộ máy, đề án cải cách tiền lương, vị trí việc làm - Báo Sức khỏe & Đời sống",
@@ -335,11 +410,11 @@
       "related_sources": []
     },
     {
-      "title": "Từ nhà trẻ miễn phí đến bữa ăn ca cho người lao động - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWNDVEJaM0ZNRXdCY25oWjIzM1pQdkFrd1FDOTkweWZWdUliTUVRRTUweVVlQmxQbW9ibmhEa1A2OE5CX0U3M3dWN1pocS1USnRqRVJyNzVTbFBVMlJfaC1NVW1kNU5laUJIZjExZVVuZ1dmNVNHSHJ2ZEZUeXF4b0NfT0kxa2dWOFNHMzRzTEU4eUdEV05RX1Z5b1BBQVhwN0JnOWh5dEVSekk?oc=5",
+      "title": "Thủ tướng yêu cầu tuyệt đối tránh cắt giảm biên chế cơ học, cào bằng - BÁO SÀI GÒN GIẢI PHÓNG",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS25aQ2FVdkJ3QWt4VXdHUGEzZ3Z3aW4taDh2czNteF8wd21BN3g2VEF3QlJCdEozdEJsQXhBd2M1VlhEREFqMUhjTk1PTmRacmhVSndmZEU4ZVQwQy1uSnFjV2tCNllPcUNKblNnMGN1ZEVlVG94VnZXMWdOcnBfc2Q3YWtELTk4VGtWZnp3UFFIajViTmViY2IwXzFGTkYxWGE2MGhpMlpJTE0?oc=5",
       "published": "21/12/2026",
-      "published_iso": "2026-12-21T14:57:55+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "published_iso": "2026-12-21T14:25:09+07:00",
+      "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
       "effective_score": 55,
@@ -349,18 +424,13 @@
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "người lao động"
+        "biên chế"
       ],
       "matched_locations": [],
       "is_central_policy": true,
       "thread_id": "",
       "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWVlSi1aMW16R1pGTDVvRmxZTThmWGNBQnNOamEzNlFjMllYVnZTYmgtSkFTcFIwbHdNQ0JJM1NweU5WaDFadmxTaEs1N0NibXJpYzFYdktKaEs0ejZrSF9qQzR3SGpIWC0zQnlBdk55cWI3ZGMwVUJ6bVJqUERJZElKVTFMRnlDLU1QRDRqMzA5MGtlVy04YnZvbFZ0Z2RJUjhqa0NwQnlVNmZTUjFHckp0eUpmQ2pxc2dV?oc=5"
-        }
-      ]
+      "related_sources": []
     },
     {
       "title": "Thủ tướng: Khẩn trương tinh chỉnh bộ máy, hoàn thiện chính sách tiền lương, việc làm - Mekong ASEAN",
@@ -383,12 +453,7 @@
       "is_central_policy": true,
       "thread_id": "",
       "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVmRreENUUGpzT0RPSXg5a1M0bFhxM0RZcGJfdE1RS2FnQXdyUjFKWkhHMlFmYW5wMjlCVHRnenVZOTNyREJPUWMyRkVoUmVjN0plUGJHRFJmQXoxbXNOS280M2M5UTA3SG51RnR0U1lxT3hWanBSamlya3ZBWFgtMUQ5MTlybmFON3ItQ05yZmpsWll0cnk2clE5MGxWcy1IQm8zNGkxeV9XWXZ0Y2xHaXpSWll5T0NJVm5PcGFkdEkzbnlUdml5dVpnN1lVakROY2R0dFdNSQ?oc=5"
-        }
-      ]
+      "related_sources": []
     },
     {
       "title": "Thủ tướng: Bộ Nội vụ đánh giá kỹ tính khả thi của việc trả lương theo vị trí việc làm - Báo Tiền Phong",
@@ -415,29 +480,6 @@
       "related_sources": []
     },
     {
-      "title": "Thông tư số 227/2026/TT-BQP hướng dẫn chế độ tiền thưởng trong Quân đội - xaydungchinhsach.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVTU1NnZzeUVmNko5RTlkVnRQd3lLc1gyMHlOaWlRNlRzSFRXUzZNX2pQc3p5VkhVeVVDTzFPNGsxU2dqcDlRSmZQS1Q5TEljcnBVRFNURDV1VUQzeW1MQ3NtaktvdDljR0E3WVpzQU54aEtoNkh1cTNJTlE0S2c0T0YzcjhpV3dRYXN0cmxLbDU3ME5hQlpycFdycUQzMnNiQkZqN2tPV1Z6SXE3a3BUa0VQNUI2SmR1SW1EV3AtTC1COGx5MFQyOUZDOA?oc=5",
-      "published": "21/12/2026",
-      "published_iso": "2026-12-21T11:20:09+07:00",
-      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 55,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "tiền thưởng"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "thread-luong-thuong-tet",
-      "thread_title": "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
-      "related_sources": []
-    },
-    {
       "title": "/ Công an xã Ninh Hải gần dân hơn từ những việc làm thiết thực - Công An Tỉnh Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNFRSSVIxWXRmaTRuZ1dPSjdlbGJmSWZ4ZHdCa0RqY3NPLUIzcHJrYTZDcGduaDlvNTU2Vjk4ZmMyeHBBdzVzTGM5SlVUOTJsY0pwRjVoTE9pV2R4WktEMENHU2hXLXFvbnFWbkFrMzdTby12cmFWN2M2cHdzT0VpcENXbm4yVFZWZlQwSjdpdUQxQm1aSG4zQkt3?oc=5",
       "published": "21/12/2026",
@@ -460,52 +502,6 @@
       "is_central_policy": false,
       "thread_id": "",
       "thread_title": "",
-      "related_sources": []
-    },
-    {
-      "title": "Công đoàn phường Thống Nhất vượt xa chỉ tiêu phát triển tổ chức cơ sở - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPME1VYndtdXJzelU5TVhJQXcxaE5qNU1QdVhKT1FRV1VoZTVhUDNjempQdHc4OWp6dU1BUjZCY19EMlhIWGkxZEpLVmV2M0lkbWlyT2drSjZlaWdsR3JpVnc5V21IUVRXZG9JYmV6VkZfU2ZSbUlwaVk5bXluRzBEZzFmVW5mXzRqblZHWnZDUjYwQkdmZzBxOFRQVU9UR0FQYjBxYVA0NHVKdThZRzFpVmN2TnA0Wkt3MTM3QmlVWko5Q3lJQ0E?oc=5",
-      "published": "21/12/2026",
-      "published_iso": "2026-12-21T10:47:37+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 55,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "công đoàn"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
-      "title": "Ba bước lấy lại quyền lợi thưởng Tết khi đã nghỉ việc - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQblE0eGxqak91NnVvdjAybGVUNVFKLXhkc1lyRmp4UHZjbERYZWJvQ1FwWmxBQnlodi1JR1dlblgwTHVnZEJadU5SanRLUzZJTkR0dnlTWUZ4cFY3YlNORHpKaTN2M0RMeHVDQnY1bm9mX0U5SjBOZGp3NDJCOW9JSWRCSXVsTE1fUG9BOEFueDJNYTJvbEl2MUlValg5cVJiMldmMU8tMVhGdU0?oc=5",
-      "published": "21/12/2026",
-      "published_iso": "2026-12-21T10:41:55+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 55,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "thưởng tết"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "thread-luong-thuong-tet",
-      "thread_title": "Chuỗi tin: Lương & Thưởng Tết tại Khánh Hòa",
       "related_sources": []
     },
     {
@@ -538,10 +534,10 @@
       ]
     },
     {
-      "title": "Dự thảo Nghị quyết về xử lý khó khăn, vướng mắc trong quản lý cán bộ, công chức, viên chức theo vị trí việc làm - xaydungchinhsach.chinhphu.vn",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQU3E5V19xakJQbFRqRVZtZ3R4NlNldmJwTGU5ZVViNnp1VnkwNlIwVWJpcTROZ3psSHdyZU9NS2J0ODl1YjdzRnpSU0hkWVdGUFduakNiVlN2RFZvdzUzQUNXQ3MwT2Nhc295MFJmeUxIRS0xV3A4SjZad0F2dy1mUUNHaXpjSlRtbGxuNWc5a3BhaXBjWTdOQTAzNDlEZEdLNHlFYVExSTFNUGVjd3paNTl4Z2YtN2c0cm9abWhEbnEyYVMwQjVhT2dlb1NiY3RXY25YbzZTcE9jdmtyOXNHVEtvY0lUWXJLelJzbzlxbkFYT21NUklZM052ZUI0R095b1ZoV3ln?oc=5",
+      "title": "Giai đoạn 2027-2031, khối Chính phủ dự kiến có 145.709 biên chế, giảm 8,11% - chinhsachcuocsong.vnanet.vn",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaVJkcXI1aGVqdURSTjAzaGJNT1hGTWVPZ1BIRm5paDAzRnhXbzlscG1UdUllbXpQRFBhRDNwRVhya3A5LTViX1BCQ1dhQWY3elVnZm5FRzR6dlhEQjU3V0h0Nk41c19mMHV6RDVwRVFqTTg0b1ZFellZcVpXZld2SEgwWFVKMktIcVZMRkRLTlFzRFdDT1NNejRMMlFOSDVQMm14TGFMdFU3ZW1ZRGF4WFhtRmlRX3FmbEE?oc=5",
       "published": "21/12/2026",
-      "published_iso": "2026-12-21T09:21:50+07:00",
+      "published_iso": "2026-12-21T09:02:00+07:00",
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
@@ -552,10 +548,7 @@
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "công chức",
-        "viên chức",
-        "việc làm",
-        "vị trí việc làm"
+        "biên chế"
       ],
       "matched_locations": [],
       "is_central_policy": true,
@@ -643,12 +636,12 @@
       "related_sources": []
     },
     {
-      "title": "Công đoàn VNPT lấy hạnh phúc và phúc lợi người lao động làm trọng tâm an sinh - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQi0wLUVuczhwLWtXeXdQbXpkUTk5RGY1QWJDME1nM1g5OGZpbTIxSWozTHozMEZZeHhVRTc0S0JpNkF1UVgtRVlJdlh1VnFWN2FFdVh0N29laEtjZjVoMWFmVHFlMVVMTk5lb2QtS0g4blBicFpNRFYySGViUzF0cjM5NGw3TzlDT25UOUFZMXR5WllCdHhwR0tJd1VnaEtpTmh6aDRMc0lERFgxN3FlN3gtSWdCWlhOQVU5SWYtaTZWNGZfQU5JNQ?oc=5",
-      "published": "20/12/2026",
-      "published_iso": "2026-12-20T08:48:01+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
+      "title": "Công an phường Ninh Chử thăm, tặng quà tri ân người có công với cách mạng nhân kỷ niệm 80 năm Ngày Toàn quốc kháng chiến (19/12/1946 - 19/12/2026) - Công An Tỉnh Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSHdiS3htR3dVbmpOa3I5b1lwaVJPWTNqckY4TnVWc3pqNmtCb01MXzNMMzJFZ2lUYUhMX01CSlBUNGRfaTNvcUwxSmN2STRNYmFuTUxLV2tTWUd6cTNKT3BoQ1RneHEyVER1eEE2cUJkdHZMYWFfU2NFVzNDSWpZM3dETmZQaE1FbnhGTUI2Z0t4MEJHS0wyU0diMHgwLUxkaDUzU0VtMzRycXVnZzJmMlpob3JWYzhMSE90bUprelhrYVEydVkyb25TZw?oc=5",
+      "published": "19/12/2026",
+      "published_iso": "2026-12-19T15:00:00+07:00",
+      "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
+      "tier": "local",
       "total_score": 55,
       "effective_score": 55,
       "alert_level": "THEO DÕI",
@@ -657,23 +650,15 @@
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "công đoàn",
-        "người lao động"
+        "người có công"
       ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1FXWlBpQ3Y0Q0hoQ2k0QUVtWlZKd2NwVnRLTm5xSHYzbTA4cl9mS2pQbmJKMDlZa2gtY2trUWxmSkpGWlNuNmVBNmM2UTdpVGtDdUY5OEN1T1dOWk9wano4ZVNMX1hQSlJsbnRVaHl4bEMwYkNGcnJyVFBoVC14cTYwd19NT0Z2WVBJdDFab2JlczY1QzctT2xsSlpWZmFlSmxwakR3VFpzUFNUQ2l1c09FV3A?oc=5"
-        },
-        {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDdHN1RCX1p0azV2eGpwZ1V2cnhsaVVyQzdlczRLdXBvRGx0TUNjSkpYNDlEV1N5c3kwSU9oZUJjdHhBZ3VSSGlzLWVPYVFERi0yMmhRZU5zS2pDV3ZRT20tNDBXM1MzOWJ0TmRwVEljRlhXbHNCSWtRdE5IRnoxbFp0dmR6ZllQOE13cWJodmFxRFJVNnF1UFd6WndSSnN5Y2tyeklvQQ?oc=5"
-        }
-      ]
+      "matched_locations": [
+        "khánh hòa"
+      ],
+      "is_central_policy": false,
+      "thread_id": "thread-nguoi-co-cong",
+      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
+      "related_sources": []
     },
     {
       "title": "Công đoàn Điện lực Việt Nam 55 năm đồng hành cùng người lao động - Tổng Liên Đoàn Lao Động Việt Nam",
@@ -704,7 +689,19 @@
         },
         {
           "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT1FXWlBpQ3Y0Q0hoQ2k0QUVtWlZKd2NwVnRLTm5xSHYzbTA4cl9mS2pQbmJKMDlZa2gtY2trUWxmSkpGWlNuNmVBNmM2UTdpVGtDdUY5OEN1T1dOWk9wano4ZVNMX1hQSlJsbnRVaHl4bEMwYkNGcnJyVFBoVC14cTYwd19NT0Z2WVBJdDFab2JlczY1QzctT2xsSlpWZmFlSmxwakR3VFpzUFNUQ2l1c09FV3A?oc=5"
+        },
+        {
+          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWVlSi1aMW16R1pGTDVvRmxZTThmWGNBQnNOamEzNlFjMllYVnZTYmgtSkFTcFIwbHdNQ0JJM1NweU5WaDFadmxTaEs1N0NibXJpYzFYdktKaEs0ejZrSF9qQzR3SGpIWC0zQnlBdk55cWI3ZGMwVUJ6bVJqUERJZElKVTFMRnlDLU1QRDRqMzA5MGtlVy04YnZvbFZ0Z2RJUjhqa0NwQnlVNmZTUjFHckp0eUpmQ2pxc2dV?oc=5"
+        },
+        {
+          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTXdiQnI3Sm1XT0hnZmRiWVNPV3ZjVmVsZWNIR3FDc09RdjZzN1hubF8tcHlIX0FTYkpQZzJoYW41QTN5azIwQlg1c09yWktFS0tBeTd0U0UzNlVMd1k2QkhPWUlSMHpSRWFMSzVpWEcweldubWdCMVRzZkg4WWNGTEFPSXQweE1QaXktLWdjZmxQNzdLOGNHM1RaSklJbWRveEdqMHhGZU5UcUxHblpKdXhzMEt0X2FmdWFjM2pUbGFtMk12Znl1TkIwLV9CNkx0NXlOemNB?oc=5"
+        },
+        {
+          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDdHN1RCX1p0azV2eGpwZ1V2cnhsaVVyQzdlczRLdXBvRGx0TUNjSkpYNDlEV1N5c3kwSU9oZUJjdHhBZ3VSSGlzLWVPYVFERi0yMmhRZU5zS2pDV3ZRT20tNDBXM1MzOWJ0TmRwVEljRlhXbHNCSWtRdE5IRnoxbFp0dmR6ZllQOE13cWJodmFxRFJVNnF1UFd6WndSSnN5Y2tyeklvQQ?oc=5"
         }
       ]
     },
@@ -740,6 +737,52 @@
       ]
     },
     {
+      "title": "Luật số 52/2026/QH16 của Quốc hội: Luật sửa đổi, bổ sung một số điều của Bộ luật Lao động, Luật Lưu trữ, Luật Bình đẳng giới, Luật Hoạt động chữ thập đỏ và Luật Việc làm - Cổng Thông tin điện tử Chính phủ",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBucTNmbTV1dVJGUWhtZWtwcENPLVFncTdFc0lfRkd2Nm5hSFUtdklLVDRla1dTNG1UQ3V1MkhpbjRjdnR2VVlhOHNLRV9xaC1vemd3OHcyV28xcDdyTUZQS09SekQwQjFxb1dzaU9Wdm5YVzdjMXpZSg?oc=5",
+      "published": "19/12/2026",
+      "published_iso": "2026-12-19T10:26:41+07:00",
+      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 55,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "việc làm"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
+      "title": "Luật số 53/2026/QH16 của Quốc hội: Luật sửa đổi, bổ sung một số điều của Luật Bảo hiểm xã hội - Cổng Thông tin điện tử Chính phủ",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YbDd6QnVEVmp0TlVCQk9GZjNUQ19uem5ZODdhajZsWDZlTjFnUGdnd3M5LUZIV296TWNGNVJDX0IzVUFMRkVLdk5DX2E5UGtwRkRMRl9QblMwdTZuLXNBMG05WnBITUNsZnpKQTdXWUNQV2ozMWdDYQ?oc=5",
+      "published": "16/12/2026",
+      "published_iso": "2026-12-16T11:49:31+07:00",
+      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+      "tier": "central",
+      "total_score": 65,
+      "effective_score": 55,
+      "alert_level": "THEO DÕI",
+      "primary_topic": "Bảo hiểm & Chế độ",
+      "matched_topics": [
+        "Bảo hiểm & Chế độ"
+      ],
+      "matched_keywords": [
+        "bảo hiểm xã hội"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
       "title": "Bộ Nội vụ đề xuất 316 vị trí việc làm viên chức - Báo Thanh Niên",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hrNkZXOVRVRmstaTFYX1UtQUswUGY1cXBwLXVuZ0N3ck5SS3Raal9PZHFYeXk4T1ZoYmFic213VnNlWk9rc3FHcE9Talpxc01TbTgwWDF5REJrM1ZfcGh5VzN0TU5ubUtQQTFUTmU1MjBNbkJUVFBCczhzT0VNVnBWR3FMLVN0S0d0dDdaQkp6cjYtZ0E?oc=5",
       "published": "18/12/2026",
@@ -747,7 +790,7 @@
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 55,
+      "effective_score": 53,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -772,7 +815,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 54,
+      "effective_score": 53,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -795,7 +838,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 54,
+      "effective_score": 52,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -820,7 +863,7 @@
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 54,
+      "effective_score": 52,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -836,54 +879,71 @@
       "related_sources": []
     },
     {
-      "title": "Công đoàn tiếp sức cho sáng kiến của công nhân - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR29GcW5IV0VyRzJLR1dmT0NRams5T3ZBLTJEXzRMX1pqOTVVRjV6RmlfSXAwSGY4NFJhOTJuS0NybUJKaXBsaVZ5UXlTTzU5X3RoblcxUkpidFNvc1lNTG00el9ja1c3X0VGR2ZxS3BCYUhJRk9XTmJVR01hZlRER0lDbnNNSXBUbkl6UktEMnZyLV9zMUxMcWFtMkZ5Zw?oc=5",
-      "published": "14/12/2026",
-      "published_iso": "2026-12-14T14:00:32+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 70,
-      "effective_score": 54,
+      "title": "Xã Tây Khánh Vĩnh thăm, tặng quà người có công với cách mạng - Báo Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXZ0Qk41NlpicjlCTHFHeWs5MlpaN3FTT2dmeDVQRTZfOE9tclNqT1lPWW84Z3l2OXZEekVmVWVpcGxabE1XYkxLNEgwWTZFdXBVOW9ZSHBxMzIxbC1hZjZjeXlwVlZkUmt1bWdlSWVHcVVBNDNDeldQdGw3WjF2dnhzWkZvN1VfSm5fZ21FR0VfUHd1OXRZS3hwUXBDaHNiTVhwb2lXdGhuNGFKcVhsRGwtYUU4UQ?oc=5",
+      "published": "21/12/2026",
+      "published_iso": "2026-12-21T20:43:00+07:00",
+      "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+      "tier": "national_press",
+      "total_score": 50,
+      "effective_score": 50,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "công đoàn"
+        "người có công"
       ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
+      "matched_locations": [
+        "khánh hòa",
+        "khánh vĩnh"
+      ],
+      "is_central_policy": false,
+      "thread_id": "thread-nguoi-co-cong",
+      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
       "related_sources": [
         {
-          "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWM4alZvUjlwTUF1MjliaFdZR1BPV0tFelhOZGk5SnRTbklIVzhTWGFpa1BaWlNlNVFiTTNzdzBXNzdQeXhhVXFNOU1ucEtMWW9LN09SNnVxSWI0MXRJbjBxV2ZqRWI0MDVBcmQ3eGNHcEd3bDFwVnZJYVNBa2ZLc2RDaWVDZ0hVbzFxQmVoQVJiUkZPZlBtYThPeDVsZHJlYzEzbXpsZGVkUFNNcC1NSg?oc=5"
+          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTS04RVdxR0l5dFpDSmpuRUc4WnNsSFBUaUsyTmVWWEpyOGQ3b0tJS3hrVDBrZFhodXYxOFhaV0F5VVZwaDlPSUNYX1Zuc3FfT3FOSEdCeVF5bl9yNlZBd21UTnR3UEExaUZmM0tnRG1HMTBaQ2dMbW5PNjI1TkQxR2FWdU5VeW8xeWl3bm9BZw?oc=5"
+        },
+        {
+          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlBvZnUyODd0SWFZbmFEZW9oZ0dtYkFHVU5Lc29pNVVxcjBSYVBoYktJeVAwM0h3WmJPdjgxMHRMcThsYWhNUnh4TUZyNnZuUF9xS05jakZlelFvVEIydzZ6LXJCTFN1UlVJNF95MnJfOFpiU2JhRGtYYVlfczV4Ui1wSWppV3duS01SOFh1Rlo2cl9NMDJFSGhaNGRiTUIzR0oxVFpUQ3FFTHpnSUU1SFU5NC0yRG90dkxTY2t5SGRPNFk?oc=5"
+        },
+        {
+          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajA5YUtxdTZHd19yLWJOT19SNW04c3M3STNLRXZHVEpHMHNTeU9FcVBHRUI0SUNEbTRVMVlOeFNpWVd0R1hOSmd3bnJOSFNpcE0zRzhtZVBJYlZwN1p5azI5d1FNNEVqM0VQVWVtYnNsUnExUGRzRllOOTgtNjZqVmNtQ1FHT1IyMmtjdHk2cVZqSm4wakwzN0FnRnNKSGkzY2hpYnJ1RGdNd29PZ0k0ZU1HUEhTYW1oNDRORGl1cUl5R3J6dGkyTk1zMnF3Sy1paTk1WE53?oc=5"
+        },
+        {
+          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDREN016TFJOT2s3NXZVaG9TUEJfSXdURmdnOFBOcDRXX1BPRFdKdXpraUFyUnAtVHkxQWtFdk5RRUpFc3RGWURMcUtscjB6RTBRQW9aOWpEUXlCSEF2d3FKa1BKTGZ0Y3FLeGhBWHhWbDE5cmpHYVBvT2l5RDh4VWdjY1hIdVZHZWFMTVVHYnNackFlcFdfSkZiVHBHNU50TGR6cUxFeElzMVEzcC1RWWxqV2RJWUUydVdVNl9n?oc=5"
         }
       ]
     },
     {
-      "title": "Công đoàn VNPT hỗ trợ đơn vị tham gia cuộc thi Ứng dụng trí tuệ nhân tạo trong công việc - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNDZtdmxTbGhEb2xnb1BRVlRiZzdmNU9WUF8zSlJmdEpva1RnTzNiYzl5RlZmQTVhMmZITTFkekltVndmZUtZRGpHUDZBdFRVNE1BeFZOVHFGWmlsMlNyZVFIZkcwaFAxOUxTOTlIbFY0R0taSkZLWjhDVnNLZzNtbVR2Ykc5Z0FZVWlLLUNYbVp2bm1jM2pYMGFtTVBVTFVGc1d3eFJYOVlWOFhxamUxdEdmd2FjTzg4cUlCWGJ0VVEtMUwwTUlUbXN6bEdpMkEyUklPWC11dVU1ZmVlWm1lMg?oc=5",
-      "published": "17/12/2026",
-      "published_iso": "2026-12-17T14:41:06+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 51,
+      "title": "Khánh Hòa: Phát huy truyền thống cách mạng, chăm lo người có công - Báo Đại biểu Nhân dân",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcU1fZU9nUnBLN2NlaWM1TG1XcW9ieW9xWUkteFBteTNmellUaExZdkl0cUxSRFY5dGhjQmliR0tPd0NNLXRMQzcwcmtqZ1JEcFVpZEgwLXpsR19rQ2hfaTVKZkpULWp4YVc5MWlvOW04NXhNV0hQdzVjV05SQXlBaTZvUHJ3V3RWZW5COWZIUFFUMk05aDhSNzA1a0pvVHZGX1JPc1Z3?oc=5",
+      "published": "21/12/2026",
+      "published_iso": "2026-12-21T19:05:01+07:00",
+      "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
+      "tier": "national_press",
+      "total_score": 50,
+      "effective_score": 50,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "công đoàn"
+        "người có công"
       ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
+      "matched_locations": [
+        "khánh hòa"
+      ],
+      "is_central_policy": false,
+      "thread_id": "thread-nguoi-co-cong",
+      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
       "related_sources": []
     },
     {
@@ -894,7 +954,7 @@
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 51,
+      "effective_score": 49,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -917,7 +977,7 @@
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 51,
+      "effective_score": 49,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -933,32 +993,6 @@
       "related_sources": []
     },
     {
-      "title": "Tỉnh ủy, HĐND, UBND, Ủy ban MTTQ Việt Nam tỉnh Khánh Hòa: Gặp mặt cán bộ lão thành cách mạng, nhân chứng lịch sử, cựu chiến binh, thân nhân liệt sĩ, người có công - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxORVJYQ05ESmF5a2N0dEhaTUlDSUM5aEJLUHQ3OUUzQVd2Q20ybTNQSlMxdG41Nkp2bGZfeTVIdE9SMlNSNzQ1MWZTOHQ3dS1Nb1NWWVhIUm9SZTVNS2stQkluZHRLYWV4SVR2NmRFb09zTTVaX2o2NklBR3A3VUxvMUdSVEZDQ3JKbzh4NFR0dEhtdS1fOWpQYXNzWHQ4TnVLOHpSR2tpc0RiRzRsUjBkUmVwX19PSW80dEFYZzFka0VJUTF4ZFc2b2pBRVlnYUhpMGc4b2ZJdW9RaW51WU5XakZsVVV2TTAzMi1tZVhiYXE5YVRjUWNqT3A5SnQzUXNjZTRYU1FPRXU?oc=5",
-      "published": "21/12/2026",
-      "published_iso": "2026-12-21T14:17:19+07:00",
-      "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-      "tier": "national_press",
-      "total_score": 50,
-      "effective_score": 50,
-      "alert_level": "THEO DÕI",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "liệt sĩ",
-        "người có công"
-      ],
-      "matched_locations": [
-        "khánh hòa"
-      ],
-      "is_central_policy": false,
-      "thread_id": "thread-nguoi-co-cong",
-      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
-      "related_sources": []
-    },
-    {
       "title": "Đồng chí Lương Đức Hải - Trưởng Ban Tổ chức Tỉnh ủy Khánh Hòa thăm, tặng quà người có công với cách ... - dangcongsan.vn",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPWWE0X0M3U2ZDMHNBZHctc25iNGlndlp3QTBHXzY4aDBJNE9oT1ZLR29GSVcxOFd6TUpiVnhmRFZ0anBvNks1SmgxT0l3WXlYZC1halJMOFB6aWh4dXpybnl1TFF4QjFBb24xRkhLWWhoeHJYMzdyd2VCbzZkM002Rzh4V2o0UWxURUJhVUpVUlRKc2tqckcxWi1yQXpXX3FEYl9JTW9sNUNjLUFTaVhKenozMU8tZWtxSThsTmRhV3ZadWtxVlJjc1BTcDhCOEZmXzNwLXhpT3B4VjJzdkZRZ3NER051SEhFbzVzbmNxMWNiMU83aTVDX0stUzNxRXhDYTZ3?oc=5",
       "published": "18/12/2026",
@@ -966,7 +1000,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 50,
+      "effective_score": 48,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -984,10 +1018,10 @@
       "related_sources": []
     },
     {
-      "title": "Bộ Nội vụ hướng dẫn triển khai Luật Viên chức và các nghị định thi hành - Tạp chí Điện tử Luật sư Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVU5FYTg0cWhVaXkxenluN0dqTWZlSjJjbHJUczZyOVVhUldCX1lIVDU0NEIxalVzTl8xcU51ZnY1aWY1emlIa09DbDlWZ0dsaHU2WUV2MXhyc09nLTlEZnotZU9oNFZ1eFdrZzd4WTlkcElhLTU2MTY1YUNrTlZ0MlZsOXpfZkQ0T2R0R0tWQ3lNVno2MmI0ZnBNR0pyLXJNR0E?oc=5",
-      "published": "16/12/2026",
-      "published_iso": "2026-12-16T18:37:00+07:00",
+      "title": "Bộ Nội vụ hướng dẫn cách tính thời gian công tác để xét tiếp nhận viên chức - Báo VietNamNet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZldTSHRsZUk3UV8zNThuTkhDSFJwREdEbWF6MlItYnpmV054TDBSVFVDNVdEeVh6cU92dm1GTm9VZ1hoMjNpclBxSURGNF8wRE5ESWc3YVdhS2t5dEZqSW1KX1o4SUVESzNWaW1tb3Nua0o2VkZEeVhLZktJSmd2LXJVMDY1OG80a29lT3FjYTRLMXl3cnUyQl9FY2NrSTZQeHpDOC1zWEZIY1ZtejdZ?oc=5",
+      "published": "17/12/2026",
+      "published_iso": "2026-12-17T05:30:00+07:00",
       "source_name": "Bộ Nội vụ - Lao động, Việc làm & Người có công",
       "tier": "central",
       "total_score": 55,
@@ -1014,7 +1048,7 @@
       "source_name": "Chính phủ - Chính sách Lao động & An sinh",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 48,
+      "effective_score": 46,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1031,54 +1065,31 @@
         {
           "source_name": "Chính phủ - Chính sách Lao động & An sinh",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8ySGdNOG9CaVZIRVE3QU02R3ZEb1gzMERfOXJ2LWc4WFlkN0F6WW9xZkVTeU1laHk5WEtpVms3UGJsRWgzOHNGYXB6cXMtNlgwYmcxS0pnekc4d1JDNzlFQ3NpanV6eGxRUklmUV9jejljcHVKNFlWZg?oc=5"
-        },
-        {
-          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZ1NxNG9TN3lrcS1rVUc1VUtsVVFRQzhxX21hdFNzMDJaTXE2ZmRqc3cwbDZZSEs4VVBxdHc2Y2FoaVY1WlRvUnpMYmRxZUpOVWdKUk01NWhUQUtwRjE2WmNqa20tWDhnaGp0czBOcGtnWm1vSlpsbjhQTWFhTlBKRkhB?oc=5"
         }
       ]
     },
     {
-      "title": "Lãnh đạo xã Diên Khánh thăm, tặng quà người có công với cách mạng - Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUXJWWWRoV0lWT3dYRkpXN2FtYWhhWlpqbDctMkJzQlhjSVZKS0gzVGVMQTFfeXBxc0Jub3VuZXdRek1Pa3ZIeUw4QW42YWdiQjBqQWw2MGQ3YUxHSnBNS1ljYXdoNS1peE9qb1lpU3ZJWk9MbTdzNFBsdW52S1RWOFRUZUItTEJpVkh0QVVkMi0?oc=5",
-      "published": "17/12/2026",
-      "published_iso": "2026-12-17T20:24:54+07:00",
-      "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-      "tier": "national_press",
-      "total_score": 50,
-      "effective_score": 47,
+      "title": "Mỗi công đoàn cơ sở duy trì một sân chơi thường xuyên - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaThIaW43RmVuT3VmMzg0ZTQzdmRZM01PdEdmd01wdVJIVk5aSmxaM1lpSVNPVXdvNG50bHhJQU1PXzBKMFAxTElPQWhvQjhOMHRRd0NCV1F5cXRZZ2pJMXlsQ0JlMVdFQVJ0STB2MWVhQzh1akJkdzI2dUdIZ3dYbmFJbncwRkpEQ1BleXF2OEFDMXFfdS1mMHlETkt3Z0NlakV6SU1BMXFvNUFNZHFWZk1R?oc=5",
+      "published": "16/12/2026",
+      "published_iso": "2026-12-16T15:06:12+07:00",
+      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 46,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "người có công"
+        "công đoàn"
       ],
-      "matched_locations": [
-        "diên khánh"
-      ],
-      "is_central_policy": false,
-      "thread_id": "thread-nguoi-co-cong",
-      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
-      "related_sources": [
-        {
-          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTjFLSVBmdHIxc0VTbDU5dFR5VVoyX0pFbHctLUhtMlE1X094c0VUSEpkWk9xWnVSTWpqWVAybldHbTFYZVZzTUdJTDhRd2JqRThad2h2X3dFMHFWQ2NjUnM4OVNkUmpyQ2RmcDB1aHBmQzQyY0dlVlFKalIyY3BQNWp3UXZuamN5Ri16Ng?oc=5"
-        },
-        {
-          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQajA5YUtxdTZHd19yLWJOT19SNW04c3M3STNLRXZHVEpHMHNTeU9FcVBHRUI0SUNEbTRVMVlOeFNpWVd0R1hOSmd3bnJOSFNpcE0zRzhtZVBJYlZwN1p5azI5d1FNNEVqM0VQVWVtYnNsUnExUGRzRllOOTgtNjZqVmNtQ1FHT1IyMmtjdHk2cVZqSm4wakwzN0FnRnNKSGkzY2hpYnJ1RGdNd29PZ0k0ZU1HUEhTYW1oNDRORGl1cUl5R3J6dGkyTk1zMnF3Sy1paTk1WE53?oc=5"
-        },
-        {
-          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY3pJNkFORS1EZTg1YlV2Q3FkSi05YkpFS1ctZXZ0dWN4cHRrMUFOcmlGNHFnUmhmTENKNWI0U0h5YTlsOGluaVpEVDVFc3VNNW5fSEMwNVg3QXNwOG1FblBUR3Q3N29kQ3c3RE5Dek9wR0JfOTZEYm5GcWhFWm5MQlN0ZkNRZHB6RFJLZzNWd2FGM1k0cVQ5V1k4NmJ1VlhtU1RwcXVlaXYzMWRXSFlmOVFMRi13TUJ2X09wUkFTVXJqZXBLZFJPZjRyN2lTQQ?oc=5"
-        },
-        {
-          "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEVhTVNKdlRESXZjMUNkZ1d1QUxacnpKS3hndWppUFludkVPd0dmMmlEeWQxeDZjUWpsSWhXVHlBRHhXaE9oX0hFWlo2bVdfYUN2R05ZMkxPVkZCbXZBdUE5eVdnZXZ5UVlHeENyREtwRGVWR3NsRVVXVVdEMDJSR1EzRkg0Y2l3Unl4eDZCNUtvckZES2syNFIyRUhWRndN?oc=5"
-        }
-      ]
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
     },
     {
       "title": "Thông tư số 75/2026/TT-BCT của Bộ Công thương: Quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc phải thường trực 24/24 giờ trong lĩnh vực sản xuất, truyền tải, phân phối điện - Cổng Thông tin điện tử Chính phủ",
@@ -1088,7 +1099,7 @@
       "source_name": "Chính phủ - Chính sách Lao động & An sinh",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 47,
+      "effective_score": 46,
       "alert_level": "THEO DÕI",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1108,11 +1119,15 @@
         },
         {
           "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUFhOU3dQSGNVWjFCV1U1VUNLY191UDQyTHBGTDdiTjc2MnRBWUt2a2RsOENPeFdfX2h5RUMwd0lDSXJ1M3FJcko3RHE2TmVLOE5IVmt6M3VaTUQtbnM3VWgwZFBRLXVNSDZHQ1I1T1JtcENTcTREOURaVHI4NVZtRTVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEMjd5REZYbkVwTm5KTU1VM3lmeVNfVG0tYldqeDhXUVlvc2tWdlNkeG5qNVo3bUJ0NUV5YW1pTExPc3I2VFFsVUNCZ1kxQkUtdG1yQ3QzWjlFcmQ5TUg4UFVMdkZZc3dnamVQN3hRY3hybmlSQ1ZQeQ?oc=5"
         },
         {
           "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNllHSGJGcjUyeXNQaEJTNDRPbU9aMnZYTnBmOGxBVmdKWUtBQUpISnpSUTMzOEY0VDRId3IwdHF0MDdIaDFVMnBvVHdPUUszbmNxV2I0aVlFYmtjNXVlWHBGekNvcGd2ME10REZPYl9wajhnN1Vpei1mU2xhMGJ5LU9R?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rU050eUk3Rm9yT2loYlI1czNTblNILWVuMHNRX3FzdWM1NTU5dV9sTE9SRWlRejZXQWM5ako3YklxWHkta3lKb1p6bjRhMkpacHNocXNlblF6UjlKa3VkNl9RSQ?oc=5"
+        },
+        {
+          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sb3RQSWs2akxzZWxFdksxYjVQWEtVM0hLNDZQOXFtV2JTcmd2RldkQk5zLWZJamwzb0tidkJlbHpPTHRTM0tjTUdLZHlFNFcwclhzRG5XbGxEdHZPcnAtdzhvYw?oc=5"
         }
       ]
     },
@@ -1124,7 +1139,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 42,
+      "effective_score": 41,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1142,37 +1157,6 @@
       "related_sources": []
     },
     {
-      "title": "Công an xã Vĩnh Hải thăm hỏi, tặng quà thân nhân liệt sĩ nhân kỷ niệm 79 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2026). - Công An Tỉnh Khánh Hòa",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNcEhpdzIwSExrWHltSFB6a1o4cUFpOUZaSFhrdWpDVEtGcVc5VGZqaDJ6RjAwR2hUMHpXS3NZeGNpNUUySHZuQkpKQ2pHRkZVQWdQQjYwd1Jsazh5RVFSeGhYY3h6elJQV0tSMkZ2TXZaVGdpMi1aazdKcTdoYTVlQzhpZE9HVjZma1EzYTRQVE9NWkxXMzlBaVRsZFJDaDJDZm01Y3pFcC11ZDVwUGc4UHEtN3hMTWVGYXFOX2JDSlJEeUhCOU5qbUN4RQ?oc=5",
-      "published": "15/12/2026",
-      "published_iso": "2026-12-15T07:16:45+07:00",
-      "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
-      "tier": "local",
-      "total_score": 55,
-      "effective_score": 42,
-      "alert_level": "THƯỜNG KỲ",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "liệt sĩ",
-        "thương binh"
-      ],
-      "matched_locations": [
-        "khánh hòa"
-      ],
-      "is_central_policy": false,
-      "thread_id": "thread-nguoi-co-cong",
-      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
-      "related_sources": [
-        {
-          "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaGI3TFBrMzk4MkIweE9pVWRrRUJGdmo5cGdTOVlKRm5RZVFHV2pDZGVTNEtTWVFXd3Baa0ZMd0E1bHdtS29tTkpOOHlMMXhGQWxJTXFsZ3hOQUxjNDUzb0xZMGE4NnBGQzlZcWFkU2dqMkg2Ynkxai1rSUswcWVpQ1d0TjR3YmxBUnhicl93RGNoS1FPNkZGZnk2WkpURzFwcFgwd19USjhqVkRwQ3lzV2xJU2tfdEJVdXdGRjExZnJabzNWMnJ0MTQ2MA?oc=5"
-        }
-      ]
-    },
-    {
       "title": "Nhiều chính sách mới liên quan đến bảo hiểm xã hội từ năm 2027 - Báo Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTBSbkswUXNzUFNiQXVoQlFNMGFHYzZmaDN3alB5VTl5X3hPUGdNTHpibFZQLWlxZTUzQUhXVjRYYmFBNkhreGhPMll4RGhiMHZHd3RlQmFoTW15blFHLVhpRjZQcVdCWDJwVXU3YTFYN0dGWDhBX3IxZ3I0Z2NLQWxtME1jQnR1aTAtR182STZyejhYdHRNSjViYlI0NEtoMnJOV2tVMWQ3My1v?oc=5",
       "published": "14/12/2026",
@@ -1180,7 +1164,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 60,
-      "effective_score": 42,
+      "effective_score": 41,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
@@ -1198,22 +1182,21 @@
       "related_sources": []
     },
     {
-      "title": "Chăm lo người có công bằng những việc làm thiết thực - Báo Khánh Hòa",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbnZoQ3MtbnhfcTV4MV9YQUs2OFhVS1RTRXdfRExGX1VzTE1LQncyd3Y2YkxiVmpPLXYwcXJCZDNnQmxtd2luTWE5VlRqSlBUUm5YdTJ1VUUtZElvaXV4Q0ZjcmZmejU5N29ZNXNNcDJpMlo1MFF5NEJ2UE5GTjgwdG52b1czNDUtb1gydXVBNVdnZXRiaXdYUGhqMkxJWDA?oc=5",
-      "published": "16/12/2026",
-      "published_iso": "2026-12-16T07:42:00+07:00",
+      "title": "Lãnh đạo tỉnh Khánh Hòa thăm, tặng quà người có công tiêu biểu tại địa phương - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTEVhTVNKdlRESXZjMUNkZ1d1QUxacnpKS3hndWppUFludkVPd0dmMmlEeWQxeDZjUWpsSWhXVHlBRHhXaE9oX0hFWlo2bVdfYUN2R05ZMkxPVkZCbXZBdUE5eVdnZXZ5UVlHeENyREtwRGVWR3NsRVVXVVdEMDJSR1EzRkg0Y2l3Unl4eDZCNUtvckZES2syNFIyRUhWRndN?oc=5",
+      "published": "15/12/2026",
+      "published_iso": "2026-12-15T21:39:14+07:00",
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 41,
+      "effective_score": 38,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "người có công",
-        "việc làm"
+        "người có công"
       ],
       "matched_locations": [
         "khánh hòa"
@@ -1231,7 +1214,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 39,
+      "effective_score": 37,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1256,7 +1239,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 38,
+      "effective_score": 36,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1281,7 +1264,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 60,
-      "effective_score": 37,
+      "effective_score": 35,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Bảo hiểm & Chế độ",
       "matched_topics": [
@@ -1306,7 +1289,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 35,
+      "effective_score": 34,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1331,7 +1314,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 34,
+      "effective_score": 33,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1348,45 +1331,13 @@
       "related_sources": []
     },
     {
-      "title": "Văn bản hợp nhất số 141/2026/VBHN-TT-BCT của Bộ Công thương: Quy định hoạt động kiểm định kỹ thuật an toàn lao động thuộc thẩm quyền quản lý của Bộ Công Thương - Cổng Thông tin điện tử Chính phủ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kUFdKeWFEeE13eFJpRDM3RGdDWVhnUGFrMExhLWRrY3h4a3pkNnAzbWJHczM5cEh5TXZzTVY4eVBOWEdseWM0a0ZDa2t1OEVOMmwyUmdVbE5vZER5dDlvR1Zfdw?oc=5",
-      "published": "09/12/2026",
-      "published_iso": "2026-12-09T10:03:57+07:00",
-      "source_name": "Chính phủ - Chính sách Lao động & An sinh",
+      "title": "Công đoàn phường Vinh Phú chăm lo cho hơn 7.600 đoàn viên - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSWM4alZvUjlwTUF1MjliaFdZR1BPV0tFelhOZGk5SnRTbklIVzhTWGFpa1BaWlNlNVFiTTNzdzBXNzdQeXhhVXFNOU1ucEtMWW9LN09SNnVxSWI0MXRJbjBxV2ZqRWI0MDVBcmQ3eGNHcEd3bDFwVnZJYVNBa2ZLc2RDaWVDZ0hVbzFxQmVoQVJiUkZPZlBtYThPeDVsZHJlYzEzbXpsZGVkUFNNcC1NSg?oc=5",
+      "published": "12/12/2026",
+      "published_iso": "2026-12-12T16:31:48+07:00",
+      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
-      "total_score": 70,
-      "effective_score": 34,
-      "alert_level": "THƯỜNG KỲ",
-      "primary_topic": "An toàn & Lao động đặc thù",
-      "matched_topics": [
-        "An toàn & Lao động đặc thù"
-      ],
-      "matched_keywords": [
-        "an toàn lao động"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": [
-        {
-          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SRXNNV1htUHY5VlNNcFJiUGt0RjV2MmtXSGplbmM3bHUzeWhxUmY5cWFTQWR0Z3pJWGdVdE9uekJSYmZkRzExM3lOVmMwb3VMRExZbkZOb0VCZw?oc=5"
-        },
-        {
-          "source_name": "Chính phủ - Chính sách Lao động & An sinh",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQUUwellLZzFNa3FKd0FaRlpJbXFqaV9aenhXSWsyc0tTVWhmUVVRNjBEcHcyM3RrcEp2Y0xtQjJmUjlJcTZVaktreEVEQnRIbWl0b3cyaHJEb1ZBM3REU0tlMTZFNXhjUlJaOXN6dGVicmphNWhpSHpnZ3F4dE01VlRVdw?oc=5"
-        }
-      ]
-    },
-    {
-      "title": "Hơn 400 cán bộ, công nhân và người lao động của nhà máy may Hoàng Thành Đô Lương tham gia chương trình tuyên truyền chiến dịch lái xe - Công An Tỉnh Khánh Hòa",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDlXRm9OdDVjR2VxMEhyNGtzS1ZGRHMzTWYwYlg0WVNUcHJTaFpEeC1NQWQ1RjZMbGRIOFk0OHZlX1dhNDVpSy1sdEpzcm1RS2xja3lPOFVCZUYyX1FkbGpmcGRlQ1BUYnk3eUU5QUZPY3M4R3YtVDBmLTk5R0M5RUFNRnhtRXJnMjViZzBZTE01ZGlfckx2QTlTN3M0R1pmRmw5SlFOMkpqejhybXBsUkFPeS01V3FKOHp4engyNjlmYWZHYm5CeA?oc=5",
-      "published": "08/12/2026",
-      "published_iso": "2026-12-08T15:00:00+07:00",
-      "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
-      "tier": "local",
-      "total_score": 70,
+      "total_score": 55,
       "effective_score": 30,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
@@ -1394,7 +1345,30 @@
         "Việc làm, Chính sách & Người có công"
       ],
       "matched_keywords": [
-        "người lao động"
+        "công đoàn"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
+      "title": "BHXH Khánh Hòa: BHXH tự nguyện là điểm tựa an sinh vững chắc cho người cao tuổi - Báo Thanh Niên",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanp4SnBUdkczYlJkeXVCc2toMkNXb3UwTU9oNXBXQWxqVndnVkh0T1drcTBaNktlTW1ybzhxaE10OFc3R1FiZGZCeGdiamtaa1lMRlpxcVgzekI5TUIzbm9RdGpBUG5Ya2dINWYyWHhFNnJOc2QxOUw2ZUJ0RkVFNnBVNlZoaV9pcTdOd0t4YmtKeldXSmpiYkJLT1VtU05sNmg4VGJrWGw0V2ZqbjROZ2FwYU5sNktrQW9Pc193Yw?oc=5",
+      "published": "09/12/2026",
+      "published_iso": "2026-12-09T15:00:00+07:00",
+      "source_name": "Cơ quan chuyên môn Khánh Hòa (Sở Nội vụ, BHXH, LĐLĐ)",
+      "tier": "local",
+      "total_score": 65,
+      "effective_score": 28,
+      "alert_level": "THƯỜNG KỲ",
+      "primary_topic": "Bảo hiểm & Chế độ",
+      "matched_topics": [
+        "Bảo hiểm & Chế độ"
+      ],
+      "matched_keywords": [
+        "bhxh"
       ],
       "matched_locations": [
         "khánh hòa"
@@ -1412,7 +1386,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 70,
-      "effective_score": 30,
+      "effective_score": 28,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
@@ -1432,31 +1406,6 @@
       "related_sources": []
     },
     {
-      "title": "BHXH Khánh Hòa: BHXH tự nguyện là điểm tựa an sinh vững chắc cho người cao tuổi - Báo Thanh Niên",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOanp4SnBUdkczYlJkeXVCc2toMkNXb3UwTU9oNXBXQWxqVndnVkh0T1drcTBaNktlTW1ybzhxaE10OFc3R1FiZGZCeGdiamtaa1lMRlpxcVgzekI5TUIzbm9RdGpBUG5Ya2dINWYyWHhFNnJOc2QxOUw2ZUJ0RkVFNnBVNlZoaV9pcTdOd0t4YmtKeldXSmpiYkJLT1VtU05sNmg4VGJrWGw0V2ZqbjROZ2FwYU5sNktrQW9Pc193Yw?oc=5",
-      "published": "09/12/2026",
-      "published_iso": "2026-12-09T15:00:00+07:00",
-      "source_name": "Cơ quan chuyên môn Khánh Hòa (Sở Nội vụ, BHXH, LĐLĐ)",
-      "tier": "local",
-      "total_score": 65,
-      "effective_score": 29,
-      "alert_level": "THƯỜNG KỲ",
-      "primary_topic": "Bảo hiểm & Chế độ",
-      "matched_topics": [
-        "Bảo hiểm & Chế độ"
-      ],
-      "matched_keywords": [
-        "bhxh"
-      ],
-      "matched_locations": [
-        "khánh hòa"
-      ],
-      "is_central_policy": false,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
       "title": "Cơ sở Cai nghiện ma túy số 2: Tổ chức Hội nghị tư vấn, giới thiệu việc làm và định hướng nghề nghiệp cho người cai nghiện ma túy chuẩn bị tái hòa nhập cộng đồng. - Công An Tỉnh Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzdxZ2xkbUk5TkR5QnprTFBJLXVCZFpTS0xyczZQbktSWklXSnNjU3dscHJDc3ByOTVsU1JZUW9XU1htX2J3WjRIRFdWZl9ZNXotTFY5RlU2dGRFYm5pbUU4clJTTnhXSmNza1BPTlRqSUVPRFE3MVU5RmpXNTBSbjVRUXdPQjFJYVNiR2U2WkhocmtQTk0zLVF3Mi1Xd1A1dTdqZzdsdW0wNzNyVzBuOFgzWDk2bXllU3N5cVI3Y01qVURSUk9CdjhSbW4?oc=5",
       "published": "11/12/2026",
@@ -1464,7 +1413,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 28,
+      "effective_score": 26,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1489,7 +1438,7 @@
       "source_name": "Văn bản QPPL tỉnh Khánh Hòa (Lao động - Vị trí việc làm)",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 27,
+      "effective_score": 26,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1517,7 +1466,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 27,
+      "effective_score": 26,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1540,7 +1489,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 23,
+      "effective_score": 22,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1562,6 +1511,30 @@
       ]
     },
     {
+      "title": "Công đoàn ở TPHCM tổ chức Chợ Tết, hỗ trợ người lao động về quê - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFcyNVhycXJ5OXVZdEhIZVhtMy1iRmRtTUNSam5xeHlaUDlwd0wtTVlhd1RZeC1xU3VDNEl2MzgybEFsV3dJRWZkM01rSkV4R1NIcTV5c2pHbUNsQ0ZSLTlGUkhOaU0zM2ZRZk9odDZZZ2k2RnVMeXNvSDBReXYzYmVhVV8xYUFjMWJqRkZkQW42ZWtyaGlHQlVFOXdqMU82YV9abDJieDBNSURhUnpnZHNJampSTzI4?oc=5",
+      "published": "10/12/2026",
+      "published_iso": "2026-12-10T15:00:00+07:00",
+      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 22,
+      "alert_level": "THƯỜNG KỲ",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "công đoàn",
+        "người lao động"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
       "title": "Sở Nội vụ triển khai khảo sát mức độ hài lòng của tổ chức, cá nhân đối với sự phục vụ của các cơ quan hành chính nhà nước - Công An Tỉnh Khánh Hòa",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3lXaUoyYVRueDhJQU42QnVEWkpXUTNvMVJuYW9Nd1BZNFZtSF9ZT2tGN0RDOUZmSi1kU3BwQzlSMXh3REgtSjlEaTlld3FTNWRuaEYtZWRDeWhWWFBub0RjbnppaGdqZ2JIaWJITFFYUFR6QmJyZUpiUE5VWUhKdnpyTTJiVXEwOUFIRlppUFpJMUZCVl9teHhoeEFPQUhsSkhMNFFST3FJNHFOWFg5LW92STRXaGRySDlqYWZFbXhTZ3ZEbEN3dA?oc=5",
       "published": "10/12/2026",
@@ -1569,7 +1542,7 @@
       "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
       "tier": "local",
       "total_score": 55,
-      "effective_score": 23,
+      "effective_score": 22,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1587,6 +1560,56 @@
       "related_sources": []
     },
     {
+      "title": "Công an xã Bác Ái Đông dâng hương tri ân các Anh Hùng liệt sĩ, thăm, tặng quà cho gia đình người có công kỷ niệm 79 năm Ngày Thương binh - Liệt sĩ (27/7/1947 - 27/7/2026) - Công An Tỉnh Khánh Hòa",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaGI3TFBrMzk4MkIweE9pVWRrRUJGdmo5cGdTOVlKRm5RZVFHV2pDZGVTNEtTWVFXd3Baa0ZMd0E1bHdtS29tTkpOOHlMMXhGQWxJTXFsZ3hOQUxjNDUzb0xZMGE4NnBGQzlZcWFkU2dqMkg2Ynkxai1rSUswcWVpQ1d0TjR3YmxBUnhicl93RGNoS1FPNkZGZnk2WkpURzFwcFgwd19USjhqVkRwQ3lzV2xJU2tfdEJVdXdGRjExZnJabzNWMnJ0MTQ2MA?oc=5",
+      "published": "10/12/2026",
+      "published_iso": "2026-12-10T14:36:29+07:00",
+      "source_name": "Công báo & Cổng TTĐT tỉnh Khánh Hòa",
+      "tier": "local",
+      "total_score": 55,
+      "effective_score": 22,
+      "alert_level": "THƯỜNG KỲ",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "liệt sĩ",
+        "người có công",
+        "thương binh"
+      ],
+      "matched_locations": [
+        "khánh hòa"
+      ],
+      "is_central_policy": false,
+      "thread_id": "thread-nguoi-co-cong",
+      "thread_title": "Chuỗi tin: Chính sách Người có công & Lương cơ sở",
+      "related_sources": []
+    },
+    {
+      "title": "TPHCM kiện toàn nhân sự Công đoàn Khu công nghiệp số 1, phụ trách 11 khu công nghiệp - Tổng Liên Đoàn Lao Động Việt Nam",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdDBtb1pRZDFKaGlyVy15MFJrdlBoRi15MDV2R2UySDk3V2w0NGN5V0o5VlAxOXdMR0RLbFJiUVNGOHlxYUpsTTNtQlFrTFpKeHRhODZQalQ2UGl6U2RmUHhsTkxudnZ5dnhlc1k2S1BvbEFaamJqNGk1V2hvaTlJWEpZX2MxTEdvc2pOVFlMcGdhMXg5SXpJN2xNQkk4VEN2c1dNN0I3VjZpdDlPeHBGUVQyZW14SzFuODdsU0dqcGRySFV5b241V055RXlRcGJmemtwX2h6REs?oc=5",
+      "published": "09/12/2026",
+      "published_iso": "2026-12-09T15:00:00+07:00",
+      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
+      "tier": "central",
+      "total_score": 55,
+      "effective_score": 18,
+      "alert_level": "THƯỜNG KỲ",
+      "primary_topic": "Việc làm, Chính sách & Người có công",
+      "matched_topics": [
+        "Việc làm, Chính sách & Người có công"
+      ],
+      "matched_keywords": [
+        "công đoàn"
+      ],
+      "matched_locations": [],
+      "is_central_policy": true,
+      "thread_id": "",
+      "thread_title": "",
+      "related_sources": []
+    },
+    {
       "title": "Khánh Hòa khảo sát lương, thưởng Tết 2027 tại doanh nghiệp - Tổng Liên Đoàn Lao Động Việt Nam",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb2NuSkszOXpzM2VXZ183YjJrYzc4bVl6MlpTeHQ1R1pPblBGOVplUFpCU3l4V2tielpyZ1FUOU5GOU9OUjNURi1JNTRNdUJXUXdMLVlPWHRSa2RpUWp4cDJod0hKU1AtTWI0N3NkNU95ay13WEdNRC1XQ3ptUzZwWndwWHVjaWFVOVl6ZldBSmNWU3hiNmRYWk5aWjBha3IxckhPU1NJTXZCdVRramRMMg?oc=5",
       "published": "10/12/2026",
@@ -1594,7 +1617,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 19,
+      "effective_score": 17,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1617,29 +1640,6 @@
       ]
     },
     {
-      "title": "TPHCM kiện toàn nhân sự Công đoàn Khu công nghiệp số 1, phụ trách 11 khu công nghiệp - Tổng Liên Đoàn Lao Động Việt Nam",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdDBtb1pRZDFKaGlyVy15MFJrdlBoRi15MDV2R2UySDk3V2w0NGN5V0o5VlAxOXdMR0RLbFJiUVNGOHlxYUpsTTNtQlFrTFpKeHRhODZQalQ2UGl6U2RmUHhsTkxudnZ5dnhlc1k2S1BvbEFaamJqNGk1V2hvaTlJWEpZX2MxTEdvc2pOVFlMcGdhMXg5SXpJN2xNQkk4VEN2c1dNN0I3VjZpdDlPeHBGUVQyZW14SzFuODdsU0dqcGRySFV5b241V055RXlRcGJmemtwX2h6REs?oc=5",
-      "published": "09/12/2026",
-      "published_iso": "2026-12-09T15:00:00+07:00",
-      "source_name": "Tổng Liên đoàn Lao động Việt Nam",
-      "tier": "central",
-      "total_score": 55,
-      "effective_score": 19,
-      "alert_level": "THƯỜNG KỲ",
-      "primary_topic": "Việc làm, Chính sách & Người có công",
-      "matched_topics": [
-        "Việc làm, Chính sách & Người có công"
-      ],
-      "matched_keywords": [
-        "công đoàn"
-      ],
-      "matched_locations": [],
-      "is_central_policy": true,
-      "thread_id": "",
-      "thread_title": "",
-      "related_sources": []
-    },
-    {
       "title": "Khánh Hòa dành nhiều nguồn lực chăm lo người có công với cách mạng - Báo Dân trí",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ1hCcm1rWV9ySmRRbkY5dUdQWnppdWJxRlNoOGxZY3lrNHF4bEZSTC1uZ2JtY1F5S1MzcG8tUEUzRzMtVG1JSjNtVUltcDBtcTBLVzFiV2ctMEFRMWVZUHc5ekZLZUUwMndfSFBuUXJZRG5LRkVhMTI0eUN3YnRVdDZ3Sm1ueU10T0RDNTFBT0ZIdEJxVUtZaG1yZ3VNYV9xMlhUUDMzUG5TZkZqSDhERDktYXpVZGhp?oc=5",
       "published": "10/12/2026",
@@ -1647,7 +1647,7 @@
       "source_name": "Báo chí tổng hợp - An toàn, Việc làm & Bảo hiểm Khánh Hòa",
       "tier": "national_press",
       "total_score": 50,
-      "effective_score": 18,
+      "effective_score": 17,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1672,7 +1672,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 15,
+      "effective_score": 14,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1695,7 +1695,7 @@
       "source_name": "Tổng Liên đoàn Lao động Việt Nam",
       "tier": "central",
       "total_score": 55,
-      "effective_score": 15,
+      "effective_score": 14,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "Việc làm, Chính sách & Người có công",
       "matched_topics": [
@@ -1718,7 +1718,7 @@
       "source_name": "Chính phủ - Chính sách Lao động & An sinh",
       "tier": "central",
       "total_score": 70,
-      "effective_score": 3,
+      "effective_score": 1,
       "alert_level": "THƯỜNG KỲ",
       "primary_topic": "An toàn & Lao động đặc thù",
       "matched_topics": [
