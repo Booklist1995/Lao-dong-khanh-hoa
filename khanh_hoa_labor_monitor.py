@@ -54,7 +54,7 @@ RSS_SOURCES: list[FeedSource] = [
     FeedSource(
         name="Chính phủ - Chính sách Lao động & An sinh",
         url=build_google_news_rss(
-            'site:chinhphu.vn ("lao động" OR "tiền lương" OR "bảo hiểm xã hội" OR "người có công" OR "an toàn lao động")'
+            '(site:chinhphu.vn OR site:xaydungchinhsach.chinhphu.vn OR site:vanban.chinhphu.vn) ("lao động" OR "bộ luật lao động" OR "văn bản hợp nhất" OR "tiền lương" OR "bảo hiểm xã hội" OR "người có công" OR "an toàn lao động")'
         ),
         tier="central",
         trust_score=15,
@@ -187,6 +187,14 @@ CENTRAL_POLICY_KEYWORDS: tuple[str, ...] = (
     "quyết định",
     "nghị quyết",
     "pháp lệnh",
+    "văn bản hợp nhất",
+    "vbhn",
+    "bộ luật lao động",
+    "bộ luật",
+    "quốc hội",
+    "văn phòng quốc hội",
+    "luật sửa đổi",
+    "luật việc làm",
     "chính phủ",
     "thủ tướng",
     "bộ nội vụ",
@@ -284,6 +292,11 @@ TOPIC_GROUPS: dict[str, dict[str, object]] = {
             "trung tâm dịch vụ việc làm",
             "phiên giao dịch việc làm",
             "công đoàn",
+            "bộ luật lao động",
+            "văn bản hợp nhất",
+            "vbhn",
+            "luật việc làm",
+            "luật bảo hiểm xã hội",
         ),
     },
 }
