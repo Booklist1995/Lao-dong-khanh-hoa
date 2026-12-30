@@ -52,9 +52,33 @@ class FeedSource:
 RSS_SOURCES: list[FeedSource] = [
     # --- Tầng 1: Nguồn Trung ương (Chủ trương, Nghị định, Chỉ thị, BHXH, Công đoàn) ---
     FeedSource(
-        name="Chính phủ - Chính sách Lao động & An sinh",
+        name="Xây dựng chính sách (Chính phủ) - Bộ luật & Tiền lương",
         url=build_google_news_rss(
-            '(site:chinhphu.vn OR site:xaydungchinhsach.chinhphu.vn OR site:vanban.chinhphu.vn) ("lao động" OR "bộ luật lao động" OR "văn bản hợp nhất" OR "tiền lương" OR "bảo hiểm xã hội" OR "người có công" OR "an toàn lao động")'
+            'site:xaydungchinhsach.chinhphu.vn ("Bộ luật Lao động" OR "văn bản hợp nhất" OR "tiền lương")'
+        ),
+        tier="central",
+        trust_score=15,
+    ),
+    FeedSource(
+        name="Xây dựng chính sách (Chính phủ) - BHXH, Việc làm & NCC",
+        url=build_google_news_rss(
+            'site:xaydungchinhsach.chinhphu.vn ("bảo hiểm xã hội" OR "người có công" OR "việc làm" OR "lao động")'
+        ),
+        tier="central",
+        trust_score=15,
+    ),
+    FeedSource(
+        name="Cổng TTĐT & Văn bản Chính phủ - Lao động & An sinh",
+        url=build_google_news_rss(
+            'site:chinhphu.vn ("lao động" OR "tiền lương" OR "bảo hiểm xã hội" OR "người có công")'
+        ),
+        tier="central",
+        trust_score=15,
+    ),
+    FeedSource(
+        name="Văn bản Chính phủ - VBHN & Pháp luật Lao động",
+        url=build_google_news_rss(
+            'site:vanban.chinhphu.vn ("lao động" OR "tiền lương" OR "văn bản hợp nhất")'
         ),
         tier="central",
         trust_score=15,
@@ -195,6 +219,10 @@ CENTRAL_POLICY_KEYWORDS: tuple[str, ...] = (
     "văn phòng quốc hội",
     "luật sửa đổi",
     "luật việc làm",
+    "lương tối thiểu",
+    "tiền lương",
+    "chính sách mới",
+    "quy định về",
     "chính phủ",
     "thủ tướng",
     "bộ nội vụ",
@@ -651,18 +679,90 @@ def parse_rss_xml(xml_bytes: bytes, source: FeedSource) -> list[RawArticle]:
     return items
 
 
+def parse_chinhsach_html(html_bytes: bytes, source: FeedSource) -> list[RawArticle]:
+    """Đọc trực tiếp danh sách bài mới từ trang xaydungchinhsach.chinhphu.vn (không phụ thuộc Google News)."""
+    text_html = html_bytes.decode("utf-8", errors="ignore")
+    now_rfc = datetime.now(VN_TZ).strftime("%a, %d %b %Y %H:%M:%S +0700")
+    pattern = re.compile(
+        r'<a[^>]+href=["\']([^"\']*-\d{14,}\.htm)["\'][^>]*>(.*?)</a>',
+        re.IGNORECASE | re.DOTALL,
+    )
+    seen_links: set[str] = set()
+    articles: list[RawArticle] = []
+    for raw_href, raw_inner in pattern.findall(text_html):
+        href = raw_href.strip()
+        if href.startswith("/"):
+            href = "https://xaydungchinhsach.chinhphu.vn" + href
+        elif not href.startswith("http"):
+            continue
+        if href in seen_links:
+            continue
+        title = re.sub(r"<[^>]+>", " ", raw_inner)
+        title = re.sub(r"\s+", " ", html.unescape(title)).strip()
+        if len(title) < 20:
+            continue
+        seen_links.add(href)
+        # Trích ngày từ ID URL kiểu -119261227193651741.htm -> 2026-12-27 19:36
+        pub_str = now_rfc
+        m_dt = re.search(r"-119(\d{2})(\d{2})(\d{2})(\d{2})(\d{2})\d*\.htm", href)
+        if m_dt:
+            yy, mm, dd, hh, mi = m_dt.groups()
+            try:
+                dt = datetime(2000 + int(yy), int(mm), int(dd), int(hh), int(mi), tzinfo=VN_TZ)
+                pub_str = dt.strftime("%a, %d %b %Y %H:%M:%S +0700")
+            except Exception:
+                pass
+        articles.append(
+            RawArticle(
+                title=title,
+                url=href,
+                summary="(Chinhphu.vn) - Trang Xây dựng chính sách, Chính phủ.",
+                published=pub_str,
+                source_name=source.name,
+                tier=source.tier,
+                trust_score=source.trust_score,
+                native_kh=False,
+            )
+        )
+    return articles
+
+
 def fetch_live_feeds(sources: list[FeedSource], timeout: int = 12) -> list[RawArticle]:
     all_raw: list[RawArticle] = []
-    headers = {"User-Agent": "KhanhHoaLaborMonitor/2.0 (+https://khanhhoa.gov.vn)"}
+    headers = {
+        "User-Agent": (
+            "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+        )
+    }
 
     for src in sources:
         req = urllib.request.Request(src.url, headers=headers)
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 xml_data = resp.read()
-                all_raw.extend(parse_rss_xml(xml_data, src))
+                parsed = parse_rss_xml(xml_data, src)
+                print(f"[Nguồn RSS] {src.name}: {len(parsed)} tin thô")
+                all_raw.extend(parsed)
         except Exception as exc:
             print(f"[Cảnh báo] Không đọc được nguồn '{src.name}': {exc}")
+
+    # Kênh dự phòng trực tiếp: đọc HTML từ trang Xây dựng chính sách (Chính phủ)
+    direct_src = FeedSource(
+        name="Xây dựng chính sách (Chính phủ - trực tiếp)",
+        url="https://xaydungchinhsach.chinhphu.vn/",
+        tier="central",
+        trust_score=15,
+    )
+    try:
+        req = urllib.request.Request(direct_src.url, headers=headers)
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            html_data = resp.read()
+            direct_parsed = parse_chinhsach_html(html_data, direct_src)
+            print(f"[Nguồn trực tiếp] {direct_src.name}: {len(direct_parsed)} liên kết")
+            all_raw.extend(direct_parsed)
+    except Exception as exc:
+        print(f"[Cảnh báo] Không đọc trực tiếp được xaydungchinhsach.chinhphu.vn: {exc}")
 
     return all_raw
 
